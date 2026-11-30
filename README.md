@@ -282,6 +282,10 @@ separate.
 | See what changed | [CHANGELOG.md](CHANGELOG.md) |
 | Report a vulnerability | [SECURITY.md](SECURITY.md) |
 
+## Wireless reliability research
+
+The [wireless reliability benchmark](research/wireless-reliability/README.md) includes an executable cell-throughput predictor, frozen release-risk tests and the underlying comparison results. The [evaluation protocol](research/wireless-reliability/protocol.md) defines the endpoints and holdouts.
+
 ## Contributing
 
 Issues and pull requests are welcome, particularly from people who file BEAD reports and

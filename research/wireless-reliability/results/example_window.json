@@ -1,0 +1,47 @@
+{
+  "devices": [
+    {
+      "mean_cqi": 6.667878245614036,
+      "mean_mbps": 0.00010479868421052631,
+      "p10_mbps": 0.0,
+      "sd_mbps": 0.0008921109707067203,
+      "tail_minus_head_mbps": -0.0005973525
+    },
+    {
+      "mean_cqi": 8.113571583333332,
+      "mean_mbps": 6.047133333333334e-05,
+      "p10_mbps": 0.0,
+      "sd_mbps": 0.0005196222209049784,
+      "tail_minus_head_mbps": -0.00036282800000000004
+    },
+    {
+      "mean_cqi": 7.010015785123967,
+      "mean_mbps": 0.0,
+      "p10_mbps": 0.0,
+      "sd_mbps": 0.0,
+      "tail_minus_head_mbps": 0.0
+    },
+    {
+      "mean_cqi": 6.006837094017094,
+      "mean_mbps": 7.40680341880342e-05,
+      "p10_mbps": 0.0,
+      "sd_mbps": 0.00062847452117098,
+      "tail_minus_head_mbps": -0.00043329800000000004
+    },
+    {
+      "mean_cqi": 7.757437768595042,
+      "mean_mbps": 0.0,
+      "p10_mbps": 0.0,
+      "sd_mbps": 0.0,
+      "tail_minus_head_mbps": 0.0
+    },
+    {
+      "mean_cqi": 7.989595630252101,
+      "mean_mbps": 9.849680672268908e-05,
+      "p10_mbps": 0.0,
+      "sd_mbps": 0.0008848045673366059,
+      "tail_minus_head_mbps": -0.0005860560000000001
+    }
+  ],
+  "focal_index": 0
+}

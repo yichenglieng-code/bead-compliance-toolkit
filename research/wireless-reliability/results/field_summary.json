@@ -1,0 +1,33 @@
+{
+  "eligible_nodes": 52,
+  "heartbeat_columns": 62,
+  "incident_count": 1,
+  "methods": {
+    "one_sample": {
+      "first_top3": null,
+      "minutes": null,
+      "pre_onset_samples": 24,
+      "pre_onset_samples_with_any_alert": 3,
+      "rank": null,
+      "top3": null
+    },
+    "topology": {
+      "first_top3": null,
+      "minutes": null,
+      "pre_onset_samples": 24,
+      "pre_onset_samples_with_any_alert": 3,
+      "rank": null,
+      "top3": null
+    },
+    "two_samples": {
+      "first_top3": null,
+      "minutes": null,
+      "pre_onset_samples": 24,
+      "pre_onset_samples_with_any_alert": 0,
+      "rank": null,
+      "top3": null
+    }
+  },
+  "prior_graphs": 249,
+  "topology_nodes": 63
+}

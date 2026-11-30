@@ -1,0 +1,114 @@
+{
+  "false_pause_rate_comparison": {
+    "absolute_gain": 0.010416666666666666,
+    "baseline": 0.03819444444444445,
+    "candidate": 0.027777777777777776,
+    "groups": 8,
+    "paired_ci95": [
+      -0.003472222222222222,
+      0.024305555555555552
+    ],
+    "relative_gain": 0.2727272727272727,
+    "wins_ties_losses": [
+      4,
+      3,
+      1
+    ]
+  },
+  "miss_rate_comparison": {
+    "absolute_gain": -0.04166666666666667,
+    "baseline": 0.046875,
+    "candidate": 0.08854166666666667,
+    "groups": 8,
+    "paired_ci95": [
+      -0.07291666666666667,
+      -0.015625
+    ],
+    "relative_gain": -0.888888888888889,
+    "wins_ties_losses": [
+      0,
+      3,
+      5
+    ]
+  },
+  "selected_baseline": "fleet_difference",
+  "test": {
+    "fleet_difference": {
+      "abstentions": 91,
+      "experiments": 8,
+      "false_pause_rate": 0.03819444444444445,
+      "false_pauses": 11,
+      "harmful": 192,
+      "median_detected_delay_sec": 30.0,
+      "miss_rate": 0.046875,
+      "missed": 9,
+      "safe": 288
+    },
+    "upgraded_only": {
+      "abstentions": 91,
+      "experiments": 8,
+      "false_pause_rate": 0.020833333333333332,
+      "false_pauses": 6,
+      "harmful": 192,
+      "median_detected_delay_sec": 30.0,
+      "miss_rate": 0.5885416666666667,
+      "missed": 113,
+      "safe": 288
+    },
+    "within_station": {
+      "abstentions": 91,
+      "experiments": 8,
+      "false_pause_rate": 0.027777777777777776,
+      "false_pauses": 8,
+      "harmful": 192,
+      "median_detected_delay_sec": 30.0,
+      "miss_rate": 0.08854166666666663,
+      "missed": 17,
+      "safe": 288
+    }
+  },
+  "training": {
+    "fleet_difference": [
+      0.053141945836938376,
+      {
+        "abstentions": 141,
+        "experiments": 12,
+        "false_pause_rate": 0.04861111111111111,
+        "false_pauses": 21,
+        "harmful": 288,
+        "median_detected_delay_sec": 30.0,
+        "miss_rate": 0.05555555555555558,
+        "missed": 16,
+        "safe": 432
+      }
+    ],
+    "upgraded_only": [
+      0.3833844250868824,
+      {
+        "abstentions": 141,
+        "experiments": 12,
+        "false_pause_rate": 0.04861111111111111,
+        "false_pauses": 21,
+        "harmful": 288,
+        "median_detected_delay_sec": 30.0,
+        "miss_rate": 0.5659722222222222,
+        "missed": 163,
+        "safe": 432
+      }
+    ],
+    "within_station": [
+      0.2352986743483102,
+      {
+        "abstentions": 141,
+        "experiments": 12,
+        "false_pause_rate": 0.04861111111111111,
+        "false_pauses": 21,
+        "harmful": 288,
+        "median_detected_delay_sec": 30.0,
+        "miss_rate": 0.07638888888888884,
+        "missed": 22,
+        "safe": 432
+      }
+    ]
+  }
+}

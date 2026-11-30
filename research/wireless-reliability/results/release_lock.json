@@ -1,0 +1,35 @@
+{
+  "baseline": "env_rf_14",
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 112030,
+  "calibration_mae": {
+    "env_rf_14": 0.12537971063436204,
+    "env_rf_3": 0.12915432856710302,
+    "env_rf_7": 0.12698879599733892,
+    "logistic_0.1": 0.1260656791813083,
+    "logistic_1": 0.09926046362332361,
+    "logistic_10": 0.12088204924211679,
+    "matched_14": 0.12639958979436022,
+    "matched_3": 0.1271166148299993,
+    "matched_7": 0.1281450762030199,
+    "prior": 0.12707592665036044
+  },
+  "calibration_versions": [
+    "6c1d94a",
+    "220d851",
+    "c942fe4",
+    "054506f",
+    "5bd2eb8",
+    "f9bff3d",
+    "f7d3b72",
+    "10e07bc",
+    "64a472a",
+    "0053a3d"
+  ],
+  "candidate": "logistic_1",
+  "development_prior": 0.011424466078549748,
+  "forecasts_sha256": "d1367576c11d788da8ff6aa95b4c0a7b063fab835a50618c64fc2d7d68d66b8d",
+  "implementation_sha256": "57712d776fa9204f52d635963f675d5d487b1b78aabf7f349d2dd4193b6712eb",
+  "primary_gate_relative": 0.15,
+  "split_sha256": "c77318fc90182510170c57603f1928826562964271918edb1b27872ea40db0e4"
+}

@@ -1,0 +1,42 @@
+{
+  "abstained": 0,
+  "baseline": "env_rf_14",
+  "brier": {
+    "absolute_gain": -0.04876230419724245,
+    "baseline": 0.008327545758401137,
+    "candidate": 0.05708984995564359,
+    "groups": 15,
+    "paired_ci95": [
+      -0.1460122065955513,
+      -4.533498189979707e-05
+    ],
+    "relative_gain": -5.855543231095336,
+    "wins_ties_losses": [
+      6,
+      0,
+      9
+    ]
+  },
+  "candidate": "logistic_1",
+  "low_runs": 3,
+  "mae": {
+    "absolute_gain": -0.060476957038971185,
+    "baseline": 0.015129950741106317,
+    "candidate": 0.07560690778007748,
+    "groups": 15,
+    "paired_ci95": [
+      -0.1738693399060711,
+      -0.0012820220925892152
+    ],
+    "relative_gain": -3.99716813847003,
+    "wins_ties_losses": [
+      6,
+      0,
+      9
+    ]
+  },
+  "passed": false,
+  "runs": 287,
+  "versions_with_low_runs": 2,
+  "zero_risk_sensitivity_mae": 0.008366013071895424
+}

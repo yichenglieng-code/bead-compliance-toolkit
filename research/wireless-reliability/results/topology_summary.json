@@ -1,0 +1,168 @@
+{
+  "joint": {
+    "cell_windows": 310,
+    "comparisons": {
+      "cell_aggregate": {
+        "absolute_gain": 0.03998180323419425,
+        "baseline": 0.08152701206306377,
+        "candidate": 0.04154520882886952,
+        "groups": 11,
+        "paired_ci95": [
+          0.029849366574463916,
+          0.05090049516974314
+        ],
+        "relative_gain": 0.49041173253432907,
+        "wins_ties_losses": [
+          11,
+          0,
+          0
+        ]
+      },
+      "focal": {
+        "absolute_gain": 0.2208967033155657,
+        "baseline": 0.26244191214443524,
+        "candidate": 0.04154520882886952,
+        "groups": 11,
+        "paired_ci95": [
+          0.16015815301295172,
+          0.279035106899529
+        ],
+        "relative_gain": 0.8416975075002309,
+        "wins_ties_losses": [
+          11,
+          0,
+          0
+        ]
+      },
+      "persistence": {
+        "absolute_gain": 0.01907066989175811,
+        "baseline": 0.06061587872062764,
+        "candidate": 0.04154520882886952,
+        "groups": 11,
+        "paired_ci95": [
+          0.009467042776468055,
+          0.02801200654526819
+        ],
+        "relative_gain": 0.3146150859192006,
+        "wins_ties_losses": [
+          8,
+          0,
+          3
+        ]
+      }
+    },
+    "experiments": 11,
+    "station_sessions": 19
+  },
+  "training_cell_windows": 793,
+  "unseen_experiments": {
+    "cell_windows": 700,
+    "comparisons": {
+      "cell_aggregate": {
+        "absolute_gain": 0.024488797752218204,
+        "baseline": 0.07484865260310615,
+        "candidate": 0.05035985485088796,
+        "groups": 11,
+        "paired_ci95": [
+          0.002686724092797625,
+          0.040346585172125624
+        ],
+        "relative_gain": 0.3271775362754084,
+        "wins_ties_losses": [
+          9,
+          0,
+          2
+        ]
+      },
+      "focal": {
+        "absolute_gain": 0.20669946904823017,
+        "baseline": 0.25705932389911806,
+        "candidate": 0.05035985485088796,
+        "groups": 11,
+        "paired_ci95": [
+          0.1533655771017786,
+          0.25744554522494123
+        ],
+        "relative_gain": 0.8040924791716506,
+        "wins_ties_losses": [
+          11,
+          0,
+          0
+        ]
+      },
+      "persistence": {
+        "absolute_gain": 0.0009419724290729709,
+        "baseline": 0.05130182727996092,
+        "candidate": 0.05035985485088796,
+        "groups": 11,
+        "paired_ci95": [
+          -0.028169460265495792,
+          0.020851497080068313
+        ],
+        "relative_gain": 0.01836138163135012,
+        "wins_ties_losses": [
+          7,
+          0,
+          4
+        ]
+      }
+    },
+    "experiments": 11,
+    "station_sessions": 46
+  },
+  "unseen_stations": {
+    "cell_windows": 388,
+    "comparisons": {
+      "cell_aggregate": {
+        "absolute_gain": 0.04154646090204893,
+        "baseline": 0.07739391564662296,
+        "candidate": 0.035847454744574014,
+        "groups": 12,
+        "paired_ci95": [
+          0.03238181897216883,
+          0.050917631636486
+        ],
+        "relative_gain": 0.536818179503259,
+        "wins_ties_losses": [
+          12,
+          0,
+          0
+        ]
+      },
+      "focal": {
+        "absolute_gain": 0.22625813545646856,
+        "baseline": 0.26210559020104257,
+        "candidate": 0.035847454744574014,
+        "groups": 12,
+        "paired_ci95": [
+          0.16286895056865203,
+          0.28752657320118574
+        ],
+        "relative_gain": 0.8632327730321281,
+        "wins_ties_losses": [
+          12,
+          0,
+          0
+        ]
+      },
+      "persistence": {
+        "absolute_gain": 0.020412222150678495,
+        "baseline": 0.0562596768952525,
+        "candidate": 0.035847454744574014,
+        "groups": 12,
+        "paired_ci95": [
+          0.010427010459122863,
+          0.029134067797632286
+        ],
+        "relative_gain": 0.36282153181724,
+        "wins_ties_losses": [
+          9,
+          0,
+          3
+        ]
+      }
+    },
+    "experiments": 12,
+    "station_sessions": 24
+  }
+}
