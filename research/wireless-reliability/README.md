@@ -1,5 +1,7 @@
 # Wireless reliability benchmark
 
+The [Fixed Wireless AI Operations Platform architecture](../../docs/fixed-wireless-ai-platform.md) describes how future workloads could reuse these datasets and benchmarks across equipment families and operators.
+
 This experiment tests whether the other devices on a base station help forecast its next 30 seconds of mean downlink throughput. A separate, prespecified primary experiment asks whether three early tests predict the later risk of a low-throughput release. Both results are included.
 
 ## Test results

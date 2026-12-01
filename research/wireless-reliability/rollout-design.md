@@ -1,5 +1,7 @@
 # Deciding whether to expand a fixed wireless firmware rollout
 
+This is a reference application for the proposed [Fixed Wireless AI Operations Platform](../../docs/fixed-wireless-ai-platform.md). The platform architecture defines the shared adapter, data and model interfaces.
+
 **Design proposal, 30 November 2026.** A rural ISP upgrades a small group of subscriber radios. They keep sending heartbeats, but customers report slower service. Before the operator upgrades the next group, a local tool should show whether the slowdown follows the new firmware, also affects an unchanged sector, or cannot yet be distinguished from missing measurements. The operator controls the rollout.
 
 ## What the operator sees
