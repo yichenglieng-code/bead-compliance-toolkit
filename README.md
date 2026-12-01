@@ -282,9 +282,9 @@ separate.
 | See what changed | [CHANGELOG.md](CHANGELOG.md) |
 | Report a vulnerability | [SECURITY.md](SECURITY.md) |
 
-## Fixed wireless AI platform design
+## Fixed wireless manufacturing platform design
 
-The [platform architecture proposal](docs/fixed-wireless-ai-platform.md) defines how equipment manufacturers can contribute adapters, how developers can publish workloads and models, and how a rural ISP could run those packages locally. Incident investigation and capacity forecasting illustrate the same extension interfaces.
+The [manufacturing test platform design](docs/fixed-wireless-ai-platform.md) connects factory release management, calibration and test history across product families. Yield investigation and test capacity planning share station adapters and a model evaluation runtime. A manufacturer can export scoped shipment evidence to an ISP.
 
 ## Wireless reliability research
 
