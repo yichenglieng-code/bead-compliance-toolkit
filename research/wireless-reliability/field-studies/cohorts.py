@@ -39,6 +39,7 @@ class Cohort:
     audit: dict
     own_columns: int
     rule_column: int
+    stations: np.ndarray | None = None
 
 
 def cutoffs(stamps):
@@ -51,7 +52,9 @@ def clock_features(t):
     return math.sin(angle), math.cos(angle)
 
 
-def assemble(times, features, outcomes, bounds, horizon, audit, own_columns, rule_column):
+def assemble(
+    times, features, outcomes, bounds, horizon, audit, own_columns, rule_column, stations=None
+):
     t = np.array(times, dtype=int)
     part = np.searchsorted(bounds, t, side="right")
     interior = part == np.searchsorted(bounds, t + horizon, side="right")
@@ -67,6 +70,7 @@ def assemble(times, features, outcomes, bounds, horizon, audit, own_columns, rul
         audit,
         own_columns,
         rule_column,
+        stations=np.asarray(stations)[interior] if stations is not None else None,
     )
 
 
@@ -116,7 +120,8 @@ def buffalo(path):
     bounds = cutoffs(stamps)
     size = (end - start) // 60 + 1
     times, features, labels = [], [], []
-    for devices in observed.values():
+    stations = []
+    for station, devices in observed.items():
         if len(devices) < 4:
             continue
         readings = np.full((size, len(devices)), np.nan)
@@ -160,7 +165,8 @@ def buffalo(path):
             label = 1.0 if count >= need else 0.0 if count + missing < need else np.nan
             times.append(t)
             labels.append(label)
-    return assemble(times, features, labels, bounds, 60, {"input_rows": n_raw}, 6, 6)
+            stations.append(station)
+    return assemble(times, features, labels, bounds, 60, {"input_rows": n_raw}, 6, 6, stations)
 
 
 def slovakia(path):

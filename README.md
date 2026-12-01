@@ -284,7 +284,7 @@ separate.
 
 ## Wireless reliability research
 
-The [wireless reliability benchmark](research/wireless-reliability/README.md) includes an executable cell-throughput predictor, frozen release-risk tests and the underlying comparison results. The [evaluation protocol](research/wireless-reliability/protocol.md) defines the endpoints and holdouts. The [residential and commercial network test protocol](research/wireless-reliability/field-studies/PROTOCOL.md) defines the field evaluations. The [public data catalog](research/wireless-reliability/data-library/README.md) identifies external datasets for follow-up experiments.
+The [wireless reliability benchmark](research/wireless-reliability/README.md) includes an executable cell-throughput predictor, frozen release-risk tests and the underlying comparison results. The [evaluation protocol](research/wireless-reliability/protocol.md) defines the endpoints and holdouts. The [residential field results and runnable alert tool](research/wireless-reliability/field-studies/README.md) are available. The [residential and commercial network test protocol](research/wireless-reliability/field-studies/PROTOCOL.md) defines the field evaluations. The [public data catalog](research/wireless-reliability/data-library/README.md) identifies external datasets for follow-up experiments.
 
 ## Contributing
 

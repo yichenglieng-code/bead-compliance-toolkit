@@ -14,6 +14,10 @@ This experiment tests whether the other devices on a base station help forecast 
 
 The next-30-second gain over the last cell mean was 0.01907 Mbps, with a 95% paired experiment-bootstrap interval of 0.00947 to 0.02801 Mbps. The same comparison on new repetitions at previously seen stations had a 1.8% point estimate and a gain interval that crossed zero. Unseen stations in previously seen experiment sessions showed a 36.3% reduction. This study covers one emulated urban RAN. A production rural ISP, different hardware, larger fan-out and actual customer outage minutes require external validation. Extra 90- and 150-second trailing-mean baselines are a post-hoc sensitivity analysis.
 
+## Field validation
+
+The [residential wireless field study and alert tool](field-studies/README.md) extends the work to hourly CPE readings from Buffalo and 15-minute sector load in a Slovak commercial LTE network.
+
 ## Data for follow-up studies
 
 The [public data catalog with a Chinese quick start](data-library/README.md) covers household CPE telemetry, commercial sector load, labeled testbed faults and broadband measurements. It includes source links, access conditions and a verified download manifest.

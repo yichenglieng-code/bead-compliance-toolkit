@@ -121,6 +121,8 @@ def metrics(y, prob, threshold):
 def paired_interval(y, baseline, candidate, week):
     improvement = (baseline - y) ** 2 - (candidate - y) ** 2
     groups, inv = np.unique(week, return_inverse=True)
+    if len(groups) < 2:
+        return {"absolute_gain": float(improvement.mean()), "ci95": None, "weeks": len(groups)}
     n = np.bincount(inv)
     changes = np.bincount(inv, weights=improvement)
     indices = np.random.default_rng(1703).integers(len(groups), size=(4000, len(groups)))
@@ -181,6 +183,12 @@ def score(folder, out):
                 "methods": lock["methods"],
                 "metrics": tables,
                 "comparison": difference,
+                "baseline_vs_own": paired_interval(
+                    y, forecasts["own_only"][scored], forecasts["baseline"][scored], week
+                ),
+                "candidate_vs_own": paired_interval(
+                    y, forecasts["own_only"][scored], forecasts["candidate"][scored], week
+                ),
                 "thresholds": lock["alert_thresholds"],
                 "audit": lock["audit"],
                 "split_counts": lock["counts"],

@@ -1,0 +1,169 @@
+{
+  "buffalo": {
+    "audit": {
+      "excluded_across_split_boundary": 2,
+      "input_rows": 365345,
+      "test_start": "2024-03-16",
+      "validation_start": "2023-10-11"
+    },
+    "baseline_vs_own": {
+      "absolute_gain": 0.03304832125745862,
+      "ci95": [
+        0.014921400645241346,
+        0.05142049073974068
+      ],
+      "weeks": 23
+    },
+    "candidate_vs_own": {
+      "absolute_gain": 0.035755112187234386,
+      "ci95": [
+        0.01958390416832167,
+        0.05263048104881529
+      ],
+      "weeks": 23
+    },
+    "comparison": {
+      "absolute_gain": 0.0027067909297757635,
+      "ci95": [
+        -0.0020126320710786715,
+        0.0073451040618140355
+      ],
+      "relative_brier_reduction": 0.050270623568044626,
+      "weeks": 23
+    },
+    "first": "2024-03-16",
+    "last": "2024-08-20",
+    "methods": {
+      "baseline": "rule_logistic",
+      "candidate": "full_boost",
+      "own_only": "own_logistic"
+    },
+    "metrics": {
+      "baseline": {
+        "alerts": 286,
+        "average_precision": 0.4731688384494888,
+        "brier": 0.05384438739081766,
+        "false_alerts": 215,
+        "missed": 21,
+        "precision": 0.24825174825174826,
+        "recall": 0.7717391304347826,
+        "true_alerts": 71
+      },
+      "candidate": {
+        "alerts": 144,
+        "average_precision": 0.5311844873329498,
+        "brier": 0.05113759646104189,
+        "false_alerts": 83,
+        "missed": 31,
+        "precision": 0.4236111111111111,
+        "recall": 0.6630434782608695,
+        "true_alerts": 61
+      },
+      "own_only": {
+        "alerts": 350,
+        "average_precision": 0.16206723342514168,
+        "brier": 0.08689270864827628,
+        "false_alerts": 288,
+        "missed": 30,
+        "precision": 0.17714285714285713,
+        "recall": 0.6739130434782609,
+        "true_alerts": 62
+      }
+    },
+    "positive": 92,
+    "protocol_sha256": "7e611b5b1d817429758d811d76d44e43c2ddf72c167d313f7a7bcabcff8a7482",
+    "split_counts": {
+      "test_candidates": 1162,
+      "training": 3838,
+      "validation": 638
+    },
+    "test_examples": 1144,
+    "thresholds": {
+      "baseline": 0.06632596182155963,
+      "candidate": 0.12450017577612849,
+      "own_only": 0.07035642620077785
+    },
+    "unknown": 18
+  },
+  "slovakia": {
+    "audit": {
+      "below_minimum_training_sites": 2,
+      "duplicate_keys": 0,
+      "excluded_across_split_boundary": 146,
+      "excluded_without_exact_neighbors": 266,
+      "input_rows": 151026,
+      "sector_keys": 75,
+      "test_start": "2023-10-19",
+      "validation_start": "2023-10-12"
+    },
+    "baseline_vs_own": {
+      "absolute_gain": 0.0,
+      "ci95": null,
+      "weeks": 1
+    },
+    "candidate_vs_own": {
+      "absolute_gain": 7.344810894672787e-05,
+      "ci95": null,
+      "weeks": 1
+    },
+    "comparison": {
+      "absolute_gain": 7.344810894672787e-05,
+      "ci95": null,
+      "relative_brier_reduction": 0.0010303188420228888,
+      "weeks": 1
+    },
+    "first": "2023-10-19",
+    "last": "2023-10-25",
+    "methods": {
+      "baseline": "own_boost",
+      "candidate": "full_boost",
+      "own_only": "own_boost"
+    },
+    "metrics": {
+      "baseline": {
+        "alerts": 3989,
+        "average_precision": 0.5709643119805095,
+        "brier": 0.07128677643371313,
+        "false_alerts": 1652,
+        "missed": 2323,
+        "precision": 0.5858611180747054,
+        "recall": 0.5015021459227468,
+        "true_alerts": 2337
+      },
+      "candidate": {
+        "alerts": 4005,
+        "average_precision": 0.5721653552700305,
+        "brier": 0.07121332832476639,
+        "false_alerts": 1657,
+        "missed": 2312,
+        "precision": 0.586267166042447,
+        "recall": 0.503862660944206,
+        "true_alerts": 2348
+      },
+      "own_only": {
+        "alerts": 3989,
+        "average_precision": 0.5709643119805095,
+        "brier": 0.07128677643371313,
+        "false_alerts": 1652,
+        "missed": 2323,
+        "precision": 0.5858611180747054,
+        "recall": 0.5015021459227468,
+        "true_alerts": 2337
+      }
+    },
+    "positive": 4660,
+    "protocol_sha256": "7e611b5b1d817429758d811d76d44e43c2ddf72c167d313f7a7bcabcff8a7482",
+    "split_counts": {
+      "test_candidates": 39134,
+      "training": 47012,
+      "validation": 42926
+    },
+    "test_examples": 39134,
+    "thresholds": {
+      "baseline": 0.3590124043331133,
+      "candidate": 0.355586235351816,
+      "own_only": 0.3590124043331133
+    },
+    "unknown": 0
+  }
+}
