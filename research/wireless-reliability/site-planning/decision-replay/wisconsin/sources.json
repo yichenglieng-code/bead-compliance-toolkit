@@ -1,0 +1,97 @@
+{
+  "553303": {
+    "public_on": "2025-07-10",
+    "kind": "input",
+    "description": "Country audit condition imposed",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=553303",
+    "sha256": "102556ddadf0e090114d38ffc6d17f032b53fbdc346ab20794c5688e6af3be83"
+  },
+  "568243": {
+    "public_on": "2025-11-20",
+    "kind": "input",
+    "description": "Country files inability to hire an auditor in time",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=568243",
+    "sha256": "c92e38d4c11c5603d6e768b79b6fcb372d39e01fe6c1e254f150731251b3e8aa"
+  },
+  "574162": {
+    "public_on": "2026-01-22",
+    "kind": "input",
+    "description": "Second extension request. Letter dated January 21, docketed January 22",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=574162",
+    "sha256": "f92e201af0c76b54f54fc92bb2f43bdf359accc0a0d8641f07c13d31f89fa6a6"
+  },
+  "574452": {
+    "public_on": "2026-01-23",
+    "kind": "input",
+    "description": "PSC asks for audit arrangements and obstacles",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=574452",
+    "sha256": "28ceff5857538ee79ec6272310c572ec6a98b80ca9c956d72c52cc3cae24d8d4"
+  },
+  "582666": {
+    "public_on": "2026-03-11",
+    "kind": "input",
+    "description": "PSC final extension through March 13 at 5 p.m. Central",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=582666",
+    "sha256": "f162ea1bac0d321d6c5e890b82637f25e9910cc5526b3c80b231aa32bb881578"
+  },
+  "583254": {
+    "public_on": "2026-03-18",
+    "kind": "outcome",
+    "description": "Country conditional eligibility withdrawn and preliminary award rescinded",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=583254",
+    "sha256": "9eef0bafdcb4de44fb6e05d07daffe8b03a69b7c7ff34ced6d034d794a9ea23c"
+  },
+  "594514": {
+    "public_on": "2026-06-18",
+    "kind": "later_context",
+    "description": "Later public notice of replacement awards for the Country cohort",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=594514",
+    "sha256": "1619d75ce5b13fdd0c357e8685fd9c8098b7013c37caa22ce65df7184c7c309a"
+  },
+  "614152": {
+    "public_on": "2026-10-02",
+    "kind": "input",
+    "description": "PSC written notice of performance-bond noncompliance for eleven Hilbert contracts. Fifteen business days to cure",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=614152",
+    "sha256": "c0930770b72476e7ba23c02e49ec246a3239f20515b5df6ebb7ce3ebf26ed10c"
+  },
+  "616397": {
+    "public_on": "2026-10-27",
+    "kind": "outcome",
+    "description": "Original termination letter, eleven agreements including five fixed-wireless awards",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=616397",
+    "sha256": "94e9ffcba0aa024b22edc6c68ce45377e0c2be123e2f97faadbfd31d8eca39a6"
+  },
+  "617220": {
+    "public_on": "2026-11-03",
+    "kind": "outcome",
+    "description": "Revised termination letter adds a sixth fixed-wireless project and reports zero disbursements",
+    "source": "https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=617220",
+    "sha256": "28485f8f19b00efd34d8e26d93a54efd113bfb6264c530b0401880b5cdd6a446"
+  },
+  "county_meeting": {
+    "event_on": "2026-09-17",
+    "public_on": "2026-09-17",
+    "channel": "in_person",
+    "kind": "input",
+    "description": "Oconto Administration Committee met in public with community members present. County administrator discussed a new BEAD match request, an audit and concerns over repayment. The stand-alone minutes upload date is unknown.",
+    "source": "https://www.ocontocountywi.gov/AgendaCenter/ViewFile/Minutes/_09172026-1067",
+    "sha256": "6d880ca7d67a2b9e41e425ffd5062b0867e5a4e703944e560f276b645aa93bcc"
+  },
+  "county_archive": {
+    "event_on": "2026-09-17",
+    "public_on": "2026-10-12",
+    "kind": "input",
+    "description": "Version of October 15 packet visibly timestamped October 12 at 2:06 p.m. The enclosed September 17 minutes reproduce the county financing concerns. Date is a documented public-availability bound, not a first-publication claim.",
+    "source": "https://www.ocontocountywi.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-1526",
+    "version_index": "https://www.ocontocountywi.gov/AgendaCenter/PreviousVersions/_10152026-1068",
+    "sha256": "316f516120fad32c2f09f425302edd2f48ca52821ae2bd009e57a4a08b4ff546"
+  },
+  "roster": {
+    "public_on": "2026-06-18",
+    "kind": "cohort",
+    "description": "June 17 projects worksheet publicly linked in June 18 notice; all Hilbert projects explicitly classified Fixed Wireless.",
+    "source": "https://psc.wi.gov/Documents/broadband/BEADAwardSummary%28June%2017%2c%202026%29.xlsx",
+    "sha256": "021e66f05e69921209975a9bc0b0446b8a8393d721e414f994eec9cf209f3c55"
+  }
+}

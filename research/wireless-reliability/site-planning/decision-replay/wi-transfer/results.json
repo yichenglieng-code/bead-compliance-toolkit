@@ -1,0 +1,338 @@
+{
+  "features": {
+    "workbook_date": "2026-06-17",
+    "workbook_sha256": "021e66f05e69921209975a9bc0b0446b8a8393d721e414f994eec9cf209f3c55"
+  },
+  "projects_by_technology": {
+    "Fiber": 102,
+    "Fixed Wireless": 19,
+    "LEO Satellite": 4,
+    "Mixed": 2
+  },
+  "cohorts": {
+    "all": {
+      "total_projects": 127,
+      "review_budget": 12,
+      "queues": {
+        "low_award_per_location": [
+          "CM61-BEAD-WI-37F001",
+          "CM61-BEAD-WI-37F002",
+          "CM61-BEAD-WI-37F003",
+          "CM61-BEAD-WI-37W006",
+          "CM61-BEAD-WI-37W008",
+          "CM61-BEAD-WI-37W007",
+          "CM61-BEAD-WI-37W004",
+          "CM61-BEAD-WI-05W001",
+          "CM61-BEAD-WI-27F002",
+          "CM61-BEAD-WI-36F001",
+          "CM61-BEAD-WI-41W021",
+          "CM61-BEAD-WI-41W008"
+        ],
+        "highest_award": [
+          "CM61-BEAD-WI-31F001",
+          "CM61-BEAD-WI-41F015",
+          "CM61-BEAD-WI-41F004",
+          "CM61-BEAD-WI-55L002",
+          "CM61-BEAD-WI-14F005",
+          "CM61-BEAD-WI-29F003",
+          "CM61-BEAD-WI-07F012",
+          "CM61-BEAD-WI-14F009",
+          "CM61-BEAD-WI-07F003",
+          "CM61-BEAD-WI-07F004",
+          "CM61-BEAD-WI-07F017",
+          "CM61-BEAD-WI-15F004"
+        ]
+      },
+      "selected_projects": [
+        {
+          "id": "CM61-BEAD-WI-05W001",
+          "name": "AMG All Fixed Wireless",
+          "recipient": "AMG Technology Investment Group LLC",
+          "technology": "Fixed Wireless",
+          "locations": 2407,
+          "award": 2018120
+        },
+        {
+          "id": "CM61-BEAD-WI-07F003",
+          "name": "Bertram Dane Fiber",
+          "recipient": "Bertram Communications LLC",
+          "technology": "Fiber",
+          "locations": 2797,
+          "award": 16804131
+        },
+        {
+          "id": "CM61-BEAD-WI-07F004",
+          "name": "Bertram Dodge Fiber",
+          "recipient": "Bertram Communications LLC",
+          "technology": "Fiber",
+          "locations": 2418,
+          "award": 15394031
+        },
+        {
+          "id": "CM61-BEAD-WI-07F012",
+          "name": "Bertram Oneida Fiber",
+          "recipient": "Bertram Communications LLC",
+          "technology": "Fiber",
+          "locations": 3227,
+          "award": 18743740
+        },
+        {
+          "id": "CM61-BEAD-WI-07F017",
+          "name": "Bertram Shawano Fiber",
+          "recipient": "Bertram Communications LLC",
+          "technology": "Fiber",
+          "locations": 2565,
+          "award": 14762606
+        },
+        {
+          "id": "CM61-BEAD-WI-14F005",
+          "name": "Brightspeed Brown Door Kewaunee Manitowoc Fiber",
+          "recipient": "Brightspeed (Connect Holding II LLC)",
+          "technology": "Fiber",
+          "locations": 7636,
+          "award": 26412455
+        },
+        {
+          "id": "CM61-BEAD-WI-14F009",
+          "name": "Brightspeed Jackson Monroe Fiber",
+          "recipient": "Brightspeed (Connect Holding II LLC)",
+          "technology": "Fiber",
+          "locations": 4821,
+          "award": 17510569
+        },
+        {
+          "id": "CM61-BEAD-WI-15F004",
+          "name": "Mosaic Washburn Sawyer Fiber",
+          "recipient": "CTC Telcom Inc.",
+          "technology": "Fiber",
+          "locations": 2974,
+          "award": 14401969
+        },
+        {
+          "id": "CM61-BEAD-WI-41F004",
+          "name": "Bug Tussel Brown Oconto Fiber",
+          "recipient": "Hilbert Communications LLC",
+          "technology": "Fiber",
+          "locations": 4937,
+          "award": 28147630
+        },
+        {
+          "id": "CM61-BEAD-WI-41W008",
+          "name": "Bug Tussel Green Iowa Richland Fixed Wireless",
+          "recipient": "Hilbert Communications LLC",
+          "technology": "Fixed Wireless",
+          "locations": 3588,
+          "award": 4329788
+        },
+        {
+          "id": "CM61-BEAD-WI-41F015",
+          "name": "Bug Tussel Marathon Taylor Fiber",
+          "recipient": "Hilbert Communications LLC",
+          "technology": "Fiber",
+          "locations": 2938,
+          "award": 31276311
+        },
+        {
+          "id": "CM61-BEAD-WI-41W021",
+          "name": "Bug Tussel Winnebago Fixed Wireless",
+          "recipient": "Hilbert Communications LLC",
+          "technology": "Fixed Wireless",
+          "locations": 249,
+          "award": 284726
+        },
+        {
+          "id": "CM61-BEAD-WI-37W004",
+          "name": "Nsight Door Fixed Wireless",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fixed Wireless",
+          "locations": 151,
+          "award": 112517
+        },
+        {
+          "id": "CM61-BEAD-WI-37W006",
+          "name": "Nsight Langlade Fixed Wireless",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fixed Wireless",
+          "locations": 140,
+          "award": 67076
+        },
+        {
+          "id": "CM61-BEAD-WI-37F003",
+          "name": "Nsight Manitowoc Fiber",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fiber",
+          "locations": 1,
+          "award": 0
+        },
+        {
+          "id": "CM61-BEAD-WI-37F002",
+          "name": "Nsight Oconto Fiber",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fiber",
+          "locations": 1144,
+          "award": 0
+        },
+        {
+          "id": "CM61-BEAD-WI-37W007",
+          "name": "Nsight Oconto Fixed Wireless",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fixed Wireless",
+          "locations": 700,
+          "award": 462204
+        },
+        {
+          "id": "CM61-BEAD-WI-37F001",
+          "name": "Nsight Shawano Fiber",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fiber",
+          "locations": 976,
+          "award": 0
+        },
+        {
+          "id": "CM61-BEAD-WI-37W008",
+          "name": "Nsight Shawano Fixed Wireless",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fixed Wireless",
+          "locations": 839,
+          "award": 472714
+        },
+        {
+          "id": "CM61-BEAD-WI-27F002",
+          "name": "Norvado Bayfield Fiber",
+          "recipient": "Norvado Inc.",
+          "technology": "Fiber",
+          "locations": 15,
+          "award": 12655
+        },
+        {
+          "id": "CM61-BEAD-WI-29F003",
+          "name": "PPCS South Fiber",
+          "recipient": "Pierce Pepin Cooperative Services",
+          "technology": "Fiber",
+          "locations": 4827,
+          "award": 20486886
+        },
+        {
+          "id": "CM61-BEAD-WI-31F001",
+          "name": "Sokaogon All Fiber",
+          "recipient": "Sokaogon Chippewa Tribe",
+          "technology": "Fiber",
+          "locations": 4530,
+          "award": 56620470
+        },
+        {
+          "id": "CM61-BEAD-WI-55L002",
+          "name": "SpaceX Nonpriority",
+          "recipient": "Space Exploration Technologies Corp.",
+          "technology": "LEO Satellite",
+          "locations": 18069,
+          "award": 27203360
+        },
+        {
+          "id": "CM61-BEAD-WI-36F001",
+          "name": "ATT Door Fiber",
+          "recipient": "Wisconsin Bell LLC dba AT&T Wisconsin",
+          "technology": "Fiber",
+          "locations": 623,
+          "award": 678907
+        }
+      ],
+      "scores_by_letter_date": {
+        "2026-10-27": {
+          "projects_named": 11,
+          "projects_without_known_outcome_in_letter": 116,
+          "named_in_queue": {
+            "low_award_per_location": [
+              "CM61-BEAD-WI-41W021"
+            ],
+            "highest_award": [
+              "CM61-BEAD-WI-41F015",
+              "CM61-BEAD-WI-41F004"
+            ]
+          }
+        },
+        "2026-11-03": {
+          "projects_named": 12,
+          "projects_without_known_outcome_in_letter": 115,
+          "named_in_queue": {
+            "low_award_per_location": [
+              "CM61-BEAD-WI-41W021"
+            ],
+            "highest_award": [
+              "CM61-BEAD-WI-41F015",
+              "CM61-BEAD-WI-41F004"
+            ]
+          }
+        }
+      }
+    },
+    "fixed_wireless": {
+      "total_projects": 19,
+      "review_budget": 1,
+      "queues": {
+        "low_award_per_location": [
+          "CM61-BEAD-WI-37W006"
+        ],
+        "highest_award": [
+          "CM61-BEAD-WI-41W008"
+        ]
+      },
+      "selected_projects": [
+        {
+          "id": "CM61-BEAD-WI-41W008",
+          "name": "Bug Tussel Green Iowa Richland Fixed Wireless",
+          "recipient": "Hilbert Communications LLC",
+          "technology": "Fixed Wireless",
+          "locations": 3588,
+          "award": 4329788
+        },
+        {
+          "id": "CM61-BEAD-WI-37W006",
+          "name": "Nsight Langlade Fixed Wireless",
+          "recipient": "NET LEC LLC.",
+          "technology": "Fixed Wireless",
+          "locations": 140,
+          "award": 67076
+        }
+      ],
+      "scores_by_letter_date": {
+        "2026-10-27": {
+          "projects_named": 5,
+          "projects_without_known_outcome_in_letter": 14,
+          "named_in_queue": {
+            "low_award_per_location": [],
+            "highest_award": []
+          }
+        },
+        "2026-11-03": {
+          "projects_named": 6,
+          "projects_without_known_outcome_in_letter": 13,
+          "named_in_queue": {
+            "low_award_per_location": [],
+            "highest_award": []
+          }
+        }
+      }
+    }
+  },
+  "source_letters": {
+    "2026-10-27": {
+      "document": "616397",
+      "sha256": "94e9ffcba0aa024b22edc6c68ce45377e0c2be123e2f97faadbfd31d8eca39a6",
+      "named_recipients": [
+        "Hilbert Communications LLC"
+      ],
+      "id_disagreements": {}
+    },
+    "2026-11-03": {
+      "document": "617220",
+      "sha256": "28485f8f19b00efd34d8e26d93a54efd113bfb6264c530b0401880b5cdd6a446",
+      "named_recipients": [
+        "Hilbert Communications LLC"
+      ],
+      "id_disagreements": {
+        "CM61-BEAD-WI-41W003": "CM61-BEAD-WI-41W013"
+      }
+    }
+  }
+}

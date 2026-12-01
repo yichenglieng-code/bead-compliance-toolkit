@@ -1,0 +1,14 @@
+{
+  "country_risk_source": "568243",
+  "hilbert_project_risk": {
+    "source": "614152",
+    "projects": [
+      "CM61-BEAD-WI-41W002",
+      "CM61-BEAD-WI-41W005",
+      "CM61-BEAD-WI-41W013",
+      "CM61-BEAD-WI-41W018",
+      "CM61-BEAD-WI-41W021"
+    ]
+  },
+  "hilbert_operator_reviews": ["county_meeting", "county_archive"]
+}

@@ -1,0 +1,243 @@
+{
+  "country": {
+    "first_documented_auditor_obstacle": "2025-11-20",
+    "psc_received_same_filing": "2025-11-20",
+    "rescission_date": "2026-03-18",
+    "calendar_days_before_rescission": 118,
+    "calendar_days_before_state_receipt": 0,
+    "final_extension_days_before_rescission": 7
+  },
+  "hilbert": {
+    "fixed_wireless_roster_size": 9,
+    "county_meeting_days_before_initial_termination": 40,
+    "county_meeting_days_before_psc_bond_warning": 15,
+    "county_packet_days_after_psc_bond_warning": 10,
+    "psc_bond_warning_days_before_initial_termination": 25,
+    "county_packet_days_before_initial_termination": 15,
+    "days_from_initial_to_revised_termination": 7,
+    "fixed_wireless_scores": [
+      {
+        "cutoff": "2026-09-16",
+        "public_meeting_channel": true,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "616397",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 5,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-09-16",
+        "public_meeting_channel": true,
+        "rule": "county_operator_review",
+        "outcome_source": "616397",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 5,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-09-16",
+        "public_meeting_channel": true,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "617220",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 6,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-09-16",
+        "public_meeting_channel": true,
+        "rule": "county_operator_review",
+        "outcome_source": "617220",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 6,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": false,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "616397",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 5,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": false,
+        "rule": "county_operator_review",
+        "outcome_source": "616397",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 5,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": false,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "617220",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 6,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": false,
+        "rule": "county_operator_review",
+        "outcome_source": "617220",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 6,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": true,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "616397",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 5,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": true,
+        "rule": "county_operator_review",
+        "outcome_source": "616397",
+        "flagged": 9,
+        "flagged_and_named": 5,
+        "flagged_but_not_named": 4,
+        "named_but_unflagged": 0,
+        "neither_flagged_nor_named": 0
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": true,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "617220",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 6,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-09-17",
+        "public_meeting_channel": true,
+        "rule": "county_operator_review",
+        "outcome_source": "617220",
+        "flagged": 9,
+        "flagged_and_named": 6,
+        "flagged_but_not_named": 3,
+        "named_but_unflagged": 0,
+        "neither_flagged_nor_named": 0
+      },
+      {
+        "cutoff": "2026-10-02",
+        "public_meeting_channel": false,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "616397",
+        "flagged": 5,
+        "flagged_and_named": 5,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 0,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-10-02",
+        "public_meeting_channel": false,
+        "rule": "county_operator_review",
+        "outcome_source": "616397",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 5,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-10-02",
+        "public_meeting_channel": false,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "617220",
+        "flagged": 5,
+        "flagged_and_named": 5,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 1,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-10-02",
+        "public_meeting_channel": false,
+        "rule": "county_operator_review",
+        "outcome_source": "617220",
+        "flagged": 0,
+        "flagged_and_named": 0,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 6,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-10-12",
+        "public_meeting_channel": false,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "616397",
+        "flagged": 5,
+        "flagged_and_named": 5,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 0,
+        "neither_flagged_nor_named": 4
+      },
+      {
+        "cutoff": "2026-10-12",
+        "public_meeting_channel": false,
+        "rule": "county_operator_review",
+        "outcome_source": "616397",
+        "flagged": 9,
+        "flagged_and_named": 5,
+        "flagged_but_not_named": 4,
+        "named_but_unflagged": 0,
+        "neither_flagged_nor_named": 0
+      },
+      {
+        "cutoff": "2026-10-12",
+        "public_meeting_channel": false,
+        "rule": "psc_named_bond_notice",
+        "outcome_source": "617220",
+        "flagged": 5,
+        "flagged_and_named": 5,
+        "flagged_but_not_named": 0,
+        "named_but_unflagged": 1,
+        "neither_flagged_nor_named": 3
+      },
+      {
+        "cutoff": "2026-10-12",
+        "public_meeting_channel": false,
+        "rule": "county_operator_review",
+        "outcome_source": "617220",
+        "flagged": 9,
+        "flagged_and_named": 6,
+        "flagged_but_not_named": 3,
+        "named_but_unflagged": 0,
+        "neither_flagged_nor_named": 0
+      }
+    ]
+  },
+  "proven_incremental_public_savings_usd": null,
+  "proven_household_improvement": null
+}

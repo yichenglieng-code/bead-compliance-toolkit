@@ -4,6 +4,8 @@
 
 ## What the public evidence changes
 
+**Historical validation.** Reviewing 5,280 of 52,809 original FCC bids by lowest subsidy per planned location selected 247 of 650 areas named in four later default notices. Reviewing the same number by largest award selected 28, but captured a larger amount of nominal support. In Wisconsin BEAD the first rule found one later termination and the second found two. [Full historical replay, portable review queue and comparison limits](decision-replay/README.md)
+
 | Decision | Evidence | Use in planning |
 | --- | --- | --- |
 | What happens if the lowest-priced provider cannot deliver? | Wisconsin cancelled Country Wireless’s conditional award of $1,017,730 after a participation condition went unmet. It approved $9,484,294 to cover the same 1,085 locations with three fiber projects and one satellite project. | The $8,466,564 increase in approved funding measures the exposure in this specific case. The planner requires an executable offer and a document reference before including its price. The cancelled award cannot establish achievable savings. [PSC replacement decision, p. 1](https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=594514) · [Award comparison](public-payments/README.md#historical-bead-comparisons-in-wisconsin) |

@@ -1,0 +1,17 @@
+{
+  "project": "Adams County FTTH Phase 2, Othello WA",
+  "bid_opened": "2025-11-05",
+  "source_url": "https://www.co.adams.wa.gov/DocumentCenter/View/2124/Bid-Tab-Fiber-to-Home-Phase-2-Request-for-Proposals-PDF",
+  "source_sha256": "075bda5ea23904dbffa0820d7cd9790392f67fa78d7453ebcabdf182dbdbd18f",
+  "bids": [
+    {"bidder": "Blue Mountain", "construction_quote_cents": 474905735},
+    {"bidder": "North Sky Communications", "construction_quote_cents": 684377085},
+    {"bidder": "Northwest Line Builders", "construction_quote_cents": 713757856},
+    {"bidder": "Cannon Construction", "construction_quote_cents": 775434643},
+    {"bidder": "Aecon Utilities US", "construction_quote_cents": 937672715}
+  ],
+  "events": [
+    {"date": "2025-12-19", "bidder": "Blue Mountain", "status": "could_not_execute", "source_page": 4},
+    {"date": "2025-12-19", "bidder": "North Sky Communications", "status": "award_approved", "source_page": 4}
+  ]
+}

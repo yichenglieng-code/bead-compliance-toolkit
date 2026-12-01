@@ -8,14 +8,16 @@
   "notices": {
     "DA-21-910A2.txt": {
       "attachment_date": "07/26/2021",
-      "unique_matched_areas": 584,
       "excluded_notice_rows": {
         "non_single_area_name_or_group": 5
       },
+      "unique_matched_areas": 584,
       "expected_matches_uniform_random": 58.39,
       "methods": {
         "low_support_over_reserve": {
           "matches": 100,
+          "original_planned_locations_in_matches": 23238,
+          "original_annual_assigned_support_in_matches_cents": 17072755,
           "share_of_notice_matches": 0.171233,
           "share_of_queue_named": 0.018939,
           "original_winning_bidders_with_hits": 8,
@@ -27,6 +29,8 @@
         },
         "low_support_per_location": {
           "matches": 166,
+          "original_planned_locations_in_matches": 23581,
+          "original_annual_assigned_support_in_matches_cents": 12328583,
           "share_of_notice_matches": 0.284247,
           "share_of_queue_named": 0.031439,
           "original_winning_bidders_with_hits": 18,
@@ -38,6 +42,8 @@
         },
         "largest_assigned_support": {
           "matches": 44,
+          "original_planned_locations_in_matches": 22495,
+          "original_annual_assigned_support_in_matches_cents": 370312846,
           "share_of_notice_matches": 0.075342,
           "share_of_queue_named": 0.008333,
           "original_winning_bidders_with_hits": 7,
@@ -51,14 +57,16 @@
     },
     "DA-21-1582A3.txt": {
       "attachment_date": "12/16/2021",
-      "unique_matched_areas": 999,
       "excluded_notice_rows": {
         "non_single_area_name_or_group": 2
       },
+      "unique_matched_areas": 999,
       "expected_matches_uniform_random": 99.883,
       "methods": {
         "low_support_over_reserve": {
           "matches": 18,
+          "original_planned_locations_in_matches": 2056,
+          "original_annual_assigned_support_in_matches_cents": 1128437,
           "share_of_notice_matches": 0.018018,
           "share_of_queue_named": 0.003409,
           "original_winning_bidders_with_hits": 4,
@@ -70,6 +78,8 @@
         },
         "low_support_per_location": {
           "matches": 191,
+          "original_planned_locations_in_matches": 5635,
+          "original_annual_assigned_support_in_matches_cents": 4191744,
           "share_of_notice_matches": 0.191191,
           "share_of_queue_named": 0.036174,
           "original_winning_bidders_with_hits": 5,
@@ -81,6 +91,8 @@
         },
         "largest_assigned_support": {
           "matches": 77,
+          "original_planned_locations_in_matches": 21779,
+          "original_annual_assigned_support_in_matches_cents": 759853993,
           "share_of_notice_matches": 0.077077,
           "share_of_queue_named": 0.014583,
           "original_winning_bidders_with_hits": 4,
@@ -89,6 +101,290 @@
           "ties_at_boundary": 1,
           "boundary_slots": 1,
           "expected_hits_uniform_boundary_ties": 77.0
+        }
+      }
+    },
+    "DA-22-185A3.txt": {
+      "attachment_date": "03/10/2022",
+      "excluded_notice_rows": {},
+      "unique_matched_areas": 213,
+      "expected_matches_uniform_random": 21.296,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 49,
+          "original_planned_locations_in_matches": 4735,
+          "original_annual_assigned_support_in_matches_cents": 7532510,
+          "share_of_notice_matches": 0.230047,
+          "share_of_queue_named": 0.00928,
+          "original_winning_bidders_with_hits": 2,
+          "states_with_hits": 5,
+          "max_hits_for_one_original_bidder": 30,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 52.223
+        },
+        "low_support_per_location": {
+          "matches": 66,
+          "original_planned_locations_in_matches": 4466,
+          "original_annual_assigned_support_in_matches_cents": 4495203,
+          "share_of_notice_matches": 0.309859,
+          "share_of_queue_named": 0.0125,
+          "original_winning_bidders_with_hits": 2,
+          "states_with_hits": 8,
+          "max_hits_for_one_original_bidder": 41,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 66.0
+        },
+        "largest_assigned_support": {
+          "matches": 7,
+          "original_planned_locations_in_matches": 2299,
+          "original_annual_assigned_support_in_matches_cents": 45656438,
+          "share_of_notice_matches": 0.032864,
+          "share_of_queue_named": 0.001326,
+          "original_winning_bidders_with_hits": 1,
+          "states_with_hits": 2,
+          "max_hits_for_one_original_bidder": 7,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 7.0
+        }
+      }
+    },
+    "DA-22-483A3.txt": {
+      "attachment_date": "05/03/2022",
+      "excluded_notice_rows": {
+        "non_single_area_name_or_group": 5
+      },
+      "unique_matched_areas": 337,
+      "expected_matches_uniform_random": 33.694,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 157,
+          "original_planned_locations_in_matches": 41783,
+          "original_annual_assigned_support_in_matches_cents": 35598918,
+          "share_of_notice_matches": 0.465875,
+          "share_of_queue_named": 0.029735,
+          "original_winning_bidders_with_hits": 5,
+          "states_with_hits": 12,
+          "max_hits_for_one_original_bidder": 129,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 156.612
+        },
+        "low_support_per_location": {
+          "matches": 159,
+          "original_planned_locations_in_matches": 35935,
+          "original_annual_assigned_support_in_matches_cents": 17129725,
+          "share_of_notice_matches": 0.47181,
+          "share_of_queue_named": 0.030114,
+          "original_winning_bidders_with_hits": 4,
+          "states_with_hits": 15,
+          "max_hits_for_one_original_bidder": 102,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 159.0
+        },
+        "largest_assigned_support": {
+          "matches": 16,
+          "original_planned_locations_in_matches": 8716,
+          "original_annual_assigned_support_in_matches_cents": 250001361,
+          "share_of_notice_matches": 0.047478,
+          "share_of_queue_named": 0.00303,
+          "original_winning_bidders_with_hits": 5,
+          "states_with_hits": 5,
+          "max_hits_for_one_original_bidder": 7,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 16.0
+        }
+      }
+    },
+    "DA-22-581A3.txt": {
+      "attachment_date": "05/25/2022",
+      "excluded_notice_rows": {
+        "non_single_area_name_or_group": 2
+      },
+      "unique_matched_areas": 27,
+      "expected_matches_uniform_random": 2.7,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 4,
+          "original_planned_locations_in_matches": 998,
+          "original_annual_assigned_support_in_matches_cents": 1655856,
+          "share_of_notice_matches": 0.148148,
+          "share_of_queue_named": 0.000758,
+          "original_winning_bidders_with_hits": 1,
+          "states_with_hits": 1,
+          "max_hits_for_one_original_bidder": 4,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 4.0
+        },
+        "low_support_per_location": {
+          "matches": 3,
+          "original_planned_locations_in_matches": 605,
+          "original_annual_assigned_support_in_matches_cents": 523805,
+          "share_of_notice_matches": 0.111111,
+          "share_of_queue_named": 0.000568,
+          "original_winning_bidders_with_hits": 2,
+          "states_with_hits": 2,
+          "max_hits_for_one_original_bidder": 2,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 3.0
+        },
+        "largest_assigned_support": {
+          "matches": 0,
+          "original_planned_locations_in_matches": 0,
+          "original_annual_assigned_support_in_matches_cents": 0,
+          "share_of_notice_matches": 0.0,
+          "share_of_queue_named": 0.0,
+          "original_winning_bidders_with_hits": 0,
+          "states_with_hits": 0,
+          "max_hits_for_one_original_bidder": 0,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 0.0
+        }
+      }
+    },
+    "DA-22-911A3.txt": {
+      "attachment_date": "08/31/2022",
+      "excluded_notice_rows": {},
+      "unique_matched_areas": 73,
+      "expected_matches_uniform_random": 7.299,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 18,
+          "original_planned_locations_in_matches": 5119,
+          "original_annual_assigned_support_in_matches_cents": 4553778,
+          "share_of_notice_matches": 0.246575,
+          "share_of_queue_named": 0.003409,
+          "original_winning_bidders_with_hits": 2,
+          "states_with_hits": 2,
+          "max_hits_for_one_original_bidder": 17,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 36.534
+        },
+        "low_support_per_location": {
+          "matches": 19,
+          "original_planned_locations_in_matches": 5128,
+          "original_annual_assigned_support_in_matches_cents": 4565898,
+          "share_of_notice_matches": 0.260274,
+          "share_of_queue_named": 0.003598,
+          "original_winning_bidders_with_hits": 2,
+          "states_with_hits": 3,
+          "max_hits_for_one_original_bidder": 18,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 19.0
+        },
+        "largest_assigned_support": {
+          "matches": 5,
+          "original_planned_locations_in_matches": 1340,
+          "original_annual_assigned_support_in_matches_cents": 35980444,
+          "share_of_notice_matches": 0.068493,
+          "share_of_queue_named": 0.000947,
+          "original_winning_bidders_with_hits": 2,
+          "states_with_hits": 2,
+          "max_hits_for_one_original_bidder": 3,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 5.0
+        }
+      }
+    }
+  },
+  "holdout_union": {
+    "previously_named_in_2021": 0,
+    "unique_matched_areas": 650,
+    "expected_matches_uniform_random": 64.989,
+    "methods": {
+      "low_support_over_reserve": {
+        "matches": 228,
+        "original_planned_locations_in_matches": 52635,
+        "original_annual_assigned_support_in_matches_cents": 49341062,
+        "share_of_notice_matches": 0.350769,
+        "share_of_queue_named": 0.043182,
+        "original_winning_bidders_with_hits": 9,
+        "states_with_hits": 18,
+        "max_hits_for_one_original_bidder": 129,
+        "ties_at_boundary": 2065,
+        "boundary_slots": 1664,
+        "expected_hits_uniform_boundary_ties": 249.369
+      },
+      "low_support_per_location": {
+        "matches": 247,
+        "original_planned_locations_in_matches": 46134,
+        "original_annual_assigned_support_in_matches_cents": 26714631,
+        "share_of_notice_matches": 0.38,
+        "share_of_queue_named": 0.04678,
+        "original_winning_bidders_with_hits": 9,
+        "states_with_hits": 21,
+        "max_hits_for_one_original_bidder": 102,
+        "ties_at_boundary": 1,
+        "boundary_slots": 1,
+        "expected_hits_uniform_boundary_ties": 247.0
+      },
+      "largest_assigned_support": {
+        "matches": 28,
+        "original_planned_locations_in_matches": 12355,
+        "original_annual_assigned_support_in_matches_cents": 331638243,
+        "share_of_notice_matches": 0.043077,
+        "share_of_queue_named": 0.005303,
+        "original_winning_bidders_with_hits": 7,
+        "states_with_hits": 9,
+        "max_hits_for_one_original_bidder": 8,
+        "ties_at_boundary": 1,
+        "boundary_slots": 1,
+        "expected_hits_uniform_boundary_ties": 28.0
+      }
+    },
+    "sensitivity": {
+      "excluded_original_bidder_frn": "0018603027",
+      "unique_matched_areas": 503,
+      "expected_matches_uniform_random": 50.291,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 99,
+          "original_planned_locations_in_matches": 11470,
+          "original_annual_assigned_support_in_matches_cents": 14238199,
+          "share_of_notice_matches": 0.196819,
+          "share_of_queue_named": 0.01875,
+          "original_winning_bidders_with_hits": 8,
+          "states_with_hits": 14,
+          "max_hits_for_one_original_bidder": 36,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 120.369
+        },
+        "low_support_per_location": {
+          "matches": 145,
+          "original_planned_locations_in_matches": 10948,
+          "original_annual_assigned_support_in_matches_cents": 10137539,
+          "share_of_notice_matches": 0.28827,
+          "share_of_queue_named": 0.027462,
+          "original_winning_bidders_with_hits": 8,
+          "states_with_hits": 18,
+          "max_hits_for_one_original_bidder": 43,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 145.0
+        },
+        "largest_assigned_support": {
+          "matches": 27,
+          "original_planned_locations_in_matches": 11670,
+          "original_annual_assigned_support_in_matches_cents": 325969163,
+          "share_of_notice_matches": 0.053678,
+          "share_of_queue_named": 0.005114,
+          "original_winning_bidders_with_hits": 6,
+          "states_with_hits": 8,
+          "max_hits_for_one_original_bidder": 8,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 27.0
         }
       }
     }

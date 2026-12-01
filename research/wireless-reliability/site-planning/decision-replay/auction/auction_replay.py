@@ -1,4 +1,4 @@
-"""Reconstruct a review queue from the 2020 FCC auction, then score two later notices."""
+"""Reconstruct a 2020 FCC auction review queue and score later published default notices."""
 
 import argparse
 import csv
@@ -9,13 +9,40 @@ import re
 import subprocess
 from collections import Counter
 from dataclasses import dataclass
-from decimal import Decimal
 from fractions import Fraction
 from pathlib import Path
 from zipfile import ZipFile
 
+from review_queue import cents, unit_support
+
 AUCTION = "https://auctiondata.fcc.gov/public/projects/auction904/static_files/"
 DOCS = "https://docs.fcc.gov/public/attachments/"
+NOTICES = {
+    "DA-21-910A2.txt": (
+        "07/26/2021",
+        "fc227d2cd1ab4a569c94796edc5a7d4db913d659ed60a23ca2bc03fe2500a23a",
+    ),
+    "DA-21-1582A3.txt": (
+        "12/16/2021",
+        "f71d71c7e8ec4221ab59bfc3950132de16f8320a883f16c4d6364b84d7e31107",
+    ),
+    "DA-22-185A3.txt": (
+        "03/10/2022",
+        "058bd9f66f9b16e214357e0d957f262fa3363620c47cdf3f3d66b3766514a636",
+    ),
+    "DA-22-483A3.txt": (
+        "05/03/2022",
+        "f5a6c6bb02027160f1f7c1ff78b93d6e5344264a47cd26e4fdb8a9433e3b8a76",
+    ),
+    "DA-22-581A3.txt": (
+        "05/25/2022",
+        "759c926d31550e662cb4f258e3bf781f4282bf34a1f2ed6a6c938e95796ebc14",
+    ),
+    "DA-22-911A3.txt": (
+        "08/31/2022",
+        "401c5939999fabb9a0cd304867a25c47a2c11910c5a5eeba219a940fd91b34e5",
+    ),
+}
 SOURCES = {
     "all_items.zip": (
         AUCTION + "all_items.zip/download",
@@ -25,16 +52,8 @@ SOURCES = {
         AUCTION + "assigned_bids.zip/download",
         "54f8f3f73043c81893242534b45344776be85d882b9d4b90f7d9bb30c00573ae",
     ),
-    "DA-21-910A2.txt": (
-        DOCS + "DA-21-910A2.txt",
-        "fc227d2cd1ab4a569c94796edc5a7d4db913d659ed60a23ca2bc03fe2500a23a",
-    ),
-    "DA-21-1582A3.txt": (
-        DOCS + "DA-21-1582A3.txt",
-        "f71d71c7e8ec4221ab59bfc3950132de16f8320a883f16c4d6364b84d7e31107",
-    ),
+    **{name: (DOCS + name, digest) for name, (_, digest) in NOTICES.items()},
 }
-NOTICES = {"DA-21-910A2.txt": "07/26/2021", "DA-21-1582A3.txt": "12/16/2021"}
 ITEM = re.compile(r"[A-Z]{2}-\d{3}-\d{7}")
 OUTCOME = re.compile(r"\s([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+\$\s*([\d,]+\.\d{2})\s*$")
 
@@ -58,16 +77,12 @@ def source(cache, name, fetch):
 
 
 def rows(content, member):
-    with ZipFile(io.BytesIO(content)) as archive:
-        with archive.open(member) as compressed, io.TextIOWrapper(compressed) as stream:
-            yield from csv.DictReader(stream)
-
-
-def cents(amount):
-    number = Decimal(amount.replace(",", "")) * 100
-    if not number.is_finite() or number < 0 or number != number.to_integral_value():
-        raise ValueError(f"Invalid nonnegative currency amount: {amount}")
-    return int(number)
+    with (
+        ZipFile(io.BytesIO(content)) as archive,
+        archive.open(member) as compressed,
+        io.TextIOWrapper(compressed) as stream,
+    ):
+        yield from csv.DictReader(stream)
 
 
 @dataclass(frozen=True)
@@ -109,11 +124,11 @@ def bids_at_close(cache, fetch):
 
 def priorities(bids):
     def order(key):
-        return sorted(((key(b), b.item) for b in bids.values()))
+        return sorted((key(b), b.item) for b in bids.values())
 
     return {
         "low_support_over_reserve": order(lambda b: Fraction(b.support, b.reserve)),
-        "low_support_per_location": order(lambda b: Fraction(b.support, b.locations)),
+        "low_support_per_location": order(lambda b: unit_support(b.support, b.locations)),
         "largest_assigned_support": order(lambda b: -b.support),
     }
 
@@ -161,7 +176,11 @@ def queue_score(ranking, budget, positives, bids):
     expected = len(strict & positives) + (budget - len(strict)) * len(tied & positives) / len(tied)
     return {
         "matches": len(hits),
-        "share_of_notice_matches": round(len(hits) / len(positives), 6),
+        "original_planned_locations_in_matches": sum(bids[item].locations for item in hits),
+        "original_annual_assigned_support_in_matches_cents": sum(
+            bids[item].support for item in hits
+        ),
+        "share_of_notice_matches": round(len(hits) / len(positives), 6) if positives else None,
         "share_of_queue_named": round(len(hits) / budget, 6),
         "original_winning_bidders_with_hits": len(firms),
         "states_with_hits": len({item[:2] for item in hits}),
@@ -169,6 +188,16 @@ def queue_score(ranking, budget, positives, bids):
         "ties_at_boundary": len(tied),
         "boundary_slots": budget - len(strict),
         "expected_hits_uniform_boundary_ties": round(expected, 3),
+    }
+
+
+def score_group(positives, rankings, budget, bids):
+    return {
+        "unique_matched_areas": len(positives),
+        "expected_matches_uniform_random": round(budget * len(positives) / len(bids), 3),
+        "methods": {
+            key: queue_score(ranked, budget, positives, bids) for key, ranked in rankings.items()
+        },
     }
 
 
@@ -192,18 +221,34 @@ def main():
         "review_budget": budget,
         "notices": {},
     }
-    for name, report_date in NOTICES.items():
+    development, holdout = set(), set()
+    for name, (report_date, _) in NOTICES.items():
         positives, excluded = notice_labels(source(args.cache, name, args.fetch), report_date, bids)
+        target = holdout if name.startswith("DA-22-") else development
+        target.update(positives)
         report["notices"][name] = {
             "attachment_date": report_date,
-            "unique_matched_areas": len(positives),
             "excluded_notice_rows": excluded,
-            "expected_matches_uniform_random": round(budget * len(positives) / len(bids), 3),
-            "methods": {
-                key: queue_score(ranking, budget, positives, bids)
-                for key, ranking in rankings.items()
-            },
+            **score_group(positives, rankings, budget, bids),
         }
+
+    new_areas = holdout - development
+    queue = {item for _, item in rankings["low_support_per_location"][:budget]}
+    counts = Counter(bids[item].bidder for item in queue & new_areas)
+    most_frequent = min(counts, key=lambda bidder: (-counts[bidder], bidder))
+    report["holdout_union"] = {
+        "previously_named_in_2021": len(holdout & development),
+        **score_group(new_areas, rankings, budget, bids),
+        "sensitivity": {
+            "excluded_original_bidder_frn": most_frequent,
+            **score_group(
+                {item for item in new_areas if bids[item].bidder != most_frequent},
+                rankings,
+                budget,
+                bids,
+            ),
+        },
+    }
     print(json.dumps(report, indent=2))
 
 

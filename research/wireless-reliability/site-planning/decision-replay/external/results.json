@@ -1,0 +1,37 @@
+{
+  "fund": "CAF II Auction",
+  "predictor_snapshot_http_last_modified": "2024-03-12",
+  "decision_as_of_utc": "2024-09-02T17:45:33Z",
+  "archived_payload_sha1_base32": "C3GIK4FXOBM5YZEGBHZM6E2EE7MZYQPA",
+  "outcome_filing_year": 2025,
+  "outcome_data_glossary_date": "2026-08-07",
+  "unit": "state x study area code x obligated speed tier, excluding WI",
+  "prior_national": 198,
+  "prior_outside_wi": 194,
+  "matched": 190,
+  "missing_outcome": 4,
+  "missing_previously_flagged": 0,
+  "outcome_only_outside_wi": 22,
+  "matched_states": 45,
+  "prior_official_warning": {
+    "flagged": 10,
+    "flagged_short": 6,
+    "unflagged": 180,
+    "unflagged_short": 37,
+    "equal_budget_random_expected_short": 2.2632
+  },
+  "prior_official_warning_strict_over_5pct_gap": {
+    "flagged": 10,
+    "flagged_short": 6,
+    "unflagged": 180,
+    "unflagged_short": 24,
+    "equal_budget_random_expected_short": 1.5789
+  },
+  "other_state_warning_among_previously_compliant": {
+    "flagged": 4,
+    "flagged_short": 0,
+    "unflagged": 176,
+    "unflagged_short": 37,
+    "equal_budget_random_expected_short": 0.8222
+  }
+}

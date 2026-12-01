@@ -1,0 +1,195 @@
+state,sac,speed_tier,holding_company,published_status,own_warning,other_state_warning,obligated_locations,certified_locations,shortfall,greater_than_5pct_shortfall
+AL,259048,1 Gbps/500 Mbps,"TOMBIGBEE COMMUNICATIONS, LLC",Compliant,False,False,279,137,True,True
+AL,259049,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,9075,10548,False,False
+AR,409041,1 Gbps/500 Mbps,"NORTH ARKANSAS ELECTRIC COOPERATIVE, INC.",Compliant,False,False,6582,7588,False,False
+AR,409042,1 Gbps/500 Mbps,OZARKS ELECTRIC COOPERATIVE,Compliant,False,False,4028,4451,False,False
+AR,409043,1 Gbps/500 Mbps,SOUTH CENTRAL ARKANSAS ELECTRIC COOPERATIVE,Compliant,False,False,566,583,False,False
+AR,409044,1 Gbps/500 Mbps,ARKANSAS VALLEY ELECTRIC COOPERATIVE CORPORATION,Compliant,False,False,758,896,False,False
+AR,409045,25 Mbps/3 Mbps,CRAIGHEAD ELECTRIC COOPERATIVE CORPORATION,Compliant,False,False,129,125,True,False
+AR,409046,25 Mbps/3 Mbps,ARISTOTLE UNIFIED COMMUNICATIONS,Compliant,False,False,3191,2663,True,True
+AR,409047,100 Mbps/20 Mbps,"WISPER ISP, LLC",Compliant,False,False,97,98,False,False
+AZ,459024,25 Mbps/3 Mbps,"ATN INTERNATIONAL, INC.",Compliant,False,True,4959,5120,False,False
+AZ,459029,25 Mbps/3 Mbps,"COMMNET WIRELESS, LLC",Non-compliant (Tier 3),True,True,1943,1813,True,True
+AZ,459030,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,354,411,False,False
+CA,542302,100 Mbps/20 Mbps,"FRONTIER COMMUNICATIONS PARENT, INC",Compliant,False,False,18,8,True,True
+CA,549032,100 Mbps/20 Mbps,"CALIFORNIA INTERNET HOLDINGS, L.P.",Compliant,False,False,10922,11123,False,False
+CA,549033,25 Mbps/3 Mbps,HANKINS INFORMATION TECHNOLOGY,Compliant,False,False,1083,1225,False,False
+CA,549034,25 Mbps/3 Mbps,"CAL.NET, INC.",Compliant,False,False,494,876,False,False
+CA,549035,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,18795,19167,False,False
+CO,469011,25 Mbps/3 Mbps,"COMMNET WIRELESS, LLC",Non-compliant (Tier 2),True,True,3384,2943,True,True
+CO,469032,1 Gbps/500 Mbps,PHILLIPS COUNTY TELEPHONE COMPANY,Compliant,False,False,21,21,False,False
+CO,469034,25 Mbps/3 Mbps,"INVENTIVE WIRELESS OF NEBRASKA, LLC DBA VISTABEAM",Compliant,False,False,336,356,False,False
+CO,469035,25 Mbps/3 Mbps,"VIAERO WIRELESS TECHNOLOGIES, INC",Compliant,False,False,731,1083,False,False
+CO,469036,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,6517,6955,False,False
+DE,565010,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,22,53,False,False
+DE,569008,25 Mbps/3 Mbps,"BLOOSURF, LLC",Compliant,False,False,1321,1756,False,False
+FL,219023,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,9859,14943,False,False
+GA,229032,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,13815,15218,False,False
+HI,623100,1 Gbps/500 Mbps,"CINCINNATI BELL, INC.",Compliant,False,False,3936,4438,False,False
+IA,351096,1 Gbps/500 Mbps,MUTUAL TELEPHONE COMPANY (IA),Compliant,False,False,191,235,False,False
+IA,359004,1 Gbps/500 Mbps,WINNEBAGO COOPERATIVE TELECOM ASSOCIATION,Compliant,False,False,101,101,False,False
+IA,359006,1 Gbps/500 Mbps,RINGSTED TELEPHONE COMPANY,Compliant,False,False,91,99,False,False
+IA,359146,25 Mbps/3 Mbps,"AMG TECHNOLOGY HOLDINGS, LLC",Compliant,False,False,3392,4552,False,False
+IA,359147,1 Gbps/500 Mbps,CASEY MUTUAL TELEPHONE COMPANY,Compliant,False,False,107,63,True,True
+IA,359148,1 Gbps/500 Mbps,MAQUOKETA VALLEY RURAL ELECTRIC COOPERATIVE,Compliant,False,False,882,1053,False,False
+IA,359149,25 Mbps/3 Mbps,LTD BROADBAND LLC,Compliant,False,True,33,34,False,False
+ID,479025,25 Mbps/3 Mbps,"NEWMAX, LLC DBA INTERMAX NETWORKS",Compliant,False,False,7129,8475,False,False
+ID,479026,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,3607,4017,False,False
+ID,479027,25 Mbps/3 Mbps,RED SPECTRUM,Compliant,False,False,185,169,True,True
+IL,349037,100 Mbps/20 Mbps,ILLINOIS ELECTRIC COOPERATIVE,Non-compliant (Tier 4),True,False,804,812,False,False
+IL,349038,1 Gbps/500 Mbps,"ILLINOIS FIBER CONNECT, LLC",Compliant,False,False,98,106,False,False
+IL,349039,25 Mbps/3 Mbps,"AMG TECHNOLOGY HOLDINGS, LLC",Compliant,False,False,2658,3970,False,False
+IL,349040,1 Gbps/500 Mbps,"WABASH INDEPENDENT NETWORKS, INC.",Compliant,False,False,261,297,False,False
+IL,349041,25 Mbps/3 Mbps,ARISTOTLE UNIFIED COMMUNICATIONS,Compliant,False,False,72,84,False,False
+IL,349042,100 Mbps/20 Mbps,"SHAWNEE COMMUNICATIONS, INC.",Compliant,False,False,494,507,False,False
+IL,349043,25 Mbps/3 Mbps,W.A.T.C.H. TV COMPANY,Compliant,False,False,848,672,True,True
+IL,349044,25 Mbps/3 Mbps,LTD BROADBAND LLC,Non-compliant (Tier 4),True,False,145,147,False,False
+IL,349045,100 Mbps/20 Mbps,"WISPER ISP, LLC",Compliant,False,False,8236,8929,False,False
+IN,320807,1 Gbps/500 Mbps,PERRY-SPENCER RURAL,Compliant,False,False,359,357,True,False
+IN,329027,1 Gbps/500 Mbps,"MARSHALL COUNTY FIBER, LLC",Compliant,False,False,981,991,False,False
+IN,329028,25 Mbps/3 Mbps,"MERCURY BROADBAND, LLC",Compliant,False,False,7371,8243,False,False
+IN,329029,100 Mbps/20 Mbps,ORANGE COUNTY REMC,Compliant,False,False,2797,3287,False,False
+IN,329030,25 Mbps/3 Mbps,W.A.T.C.H. TV COMPANY,Compliant,False,False,3877,3539,True,True
+IN,329031,100 Mbps/20 Mbps,"WISPER ISP, LLC",Compliant,False,False,9,13,False,False
+KS,419043,1 Gbps/500 Mbps,"IDEATEK TELCOM, LLC",Compliant,False,False,2078,2081,False,False
+KS,419044,25 Mbps/3 Mbps,"AMG TECHNOLOGY HOLDINGS, LLC",Compliant,False,False,1433,2088,False,False
+KS,419045,25 Mbps/3 Mbps,"MERCURY BROADBAND, LLC.",Compliant,False,False,776,754,True,False
+KS,419046,1 Gbps/500 Mbps,"TWIN VALLEY MANAGEMENT, INC.",Compliant,False,False,9,9,False,False
+KS,419047,100 Mbps/20 Mbps,"WISPER ISP, LLC",Compliant,False,False,414,482,False,False
+KY,265061,1 Gbps/500 Mbps,CINCINNATI BELL INC.,Compliant,False,False,321,332,False,False
+KY,269053,1 Gbps/500 Mbps,"GIBSON CONNECT, LLC",Compliant,False,False,119,123,False,False
+KY,269054,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,4169,4470,False,False
+LA,279054,1 Gbps/500 Mbps,"ALLEN'S T.V. CABLE SERVICE, INC.",Compliant,False,False,794,847,False,False
+LA,279055,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,4427,4704,False,False
+MA,115112,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,247,384,False,False
+MA,119009,25 Mbps/3 Mbps,"OTELCO, INC.",Compliant,False,False,772,823,False,False
+MA,119010,10 Mbps/1 Mbps,WESTFIELD GAS & ELECTRIC,Compliant,False,False,368,300,True,True
+MD,185030,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,940,953,False,False
+MD,189036,25 Mbps/3 Mbps,"BLOOSURF, LLC",Compliant,False,False,3770,4168,False,False
+MD,189037,25 Mbps/3 Mbps,"DECLARATION NETWORKS GROUP, INC",Compliant,False,False,2454,2511,False,False
+ME,109021,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,4098,4122,False,False
+MI,316131,1 Gbps/500 Mbps,MIDWEST ENERGY COOPERATIVE,Compliant,False,False,2386,2591,False,False
+MI,319046,1 Gbps/500 Mbps,"GREAT LAKES ENERGY CONNECTIONS, INC.",Compliant,False,False,357,371,False,False
+MI,319048,25 Mbps/3 Mbps,"MERCURY BROADBAND, LLC",Compliant,False,False,971,926,True,False
+MI,319049,1 Gbps/500 Mbps,TRI-COUNTY ELECTRIC COOPERATIVE,Compliant,False,False,106,106,False,False
+MI,319050,25 Mbps/3 Mbps,"POINT BROADBAND FIBER HOLDING, LLC",Compliant,False,False,48,58,False,False
+MN,366130,1 Gbps/500 Mbps,FEDERATED TELEPHONE COOPERATIVE,Compliant,False,False,721,725,False,False
+MN,366132,1 Gbps/500 Mbps,PAUL BUNYAN RURAL TELEPHONE COOPERATIVE,Compliant,False,False,315,351,False,False
+MN,369015,100 Mbps/20 Mbps,MIDCONTINENT COMMUNICATIONS,Compliant,False,False,5948,6047,False,False
+MN,369020,1 Gbps/500 Mbps,FARMERS MUTUAL TELEPHONE COMPANY,Compliant,False,False,51,51,False,False
+MN,369038,1 Gbps/500 Mbps,"METRONET HOLDINGS, LLC",Compliant,False,False,672,922,False,False
+MN,369039,1 Gbps/500 Mbps,GARDEN VALLEY TELEPHONE COMPANY,Compliant,False,False,95,95,False,False
+MN,369040,1 Gbps/500 Mbps,HALSTAD TELEPHONE COMPANY,Compliant,False,False,7,7,False,False
+MN,369041,1 Gbps/500 Mbps,"INTERSTATE TELECOMMUNICATIONS COOPERATIVE, INC.",Compliant,False,False,209,212,False,False
+MN,369042,1 Gbps/500 Mbps,WEST CENTRAL TELEPHONE ASSOCIATION,Compliant,False,False,494,499,False,False
+MN,369043,100 Mbps/20 Mbps,BROADBAND CORP,Compliant,False,False,128,103,True,True
+MN,369044,1 Gbps/500 Mbps,CONSOLIDATED TELEPHONE COMPANY,Compliant,False,False,358,361,False,False
+MN,369045,1 Gbps/500 Mbps,"ROSEAU ELECTRIC COOPERATIVE, INC.",Compliant,False,False,326,328,False,False
+MN,369046,1 Gbps/500 Mbps,WIKSTROM TELEPHONE COMPANY,Compliant,False,False,56,56,False,False
+MN,369047,25 Mbps/3 Mbps,LTD BROADBAND LLC,Compliant,False,True,840,869,False,False
+MO,429001,25 Mbps/3 Mbps,Mark Twain Rural Telephone Company,Compliant,False,False,676,676,False,False
+MO,429031,1 Gbps/500 Mbps,CHARITON VALLEY COMMUNICATIONS CORPORATION,Compliant,False,False,847,890,False,False
+MO,429036,1 Gbps/500 Mbps,"BARRY ELECTRIC COOPERATIVE, INC.",Compliant,False,False,2308,2312,False,False
+MO,429037,1 Gbps/500 Mbps,"CALLABYTE TECHNOLOGY, LLC",Compliant,False,False,1485,1383,True,True
+MO,429038,1 Gbps/500 Mbps,"CO-MO COMM, INC.",Compliant,False,False,8356,8628,False,False
+MO,429039,1 Gbps/500 Mbps,"GOSEMO, LLC",Compliant,False,False,1783,2057,False,False
+MO,429040,1 Gbps/500 Mbps,"UNITED SERVICES, INC.",Compliant,False,False,5590,5673,False,False
+MO,429041,1 Gbps/500 Mbps,"MID-STATES SERVICES, LLC",Compliant,False,False,358,360,False,False
+MO,429042,25 Mbps/3 Mbps,"MERCURY BROADBAND, LLC",Compliant,False,False,1954,2088,False,False
+MO,429043,100 Mbps/20 Mbps,"AIR LINK RURAL BROADBAND, LLC",Compliant,False,False,2321,2184,True,True
+MO,429044,25 Mbps/3 Mbps,ARISTOTLE UNIFIED COMMUNICATIONS,Compliant,False,False,,,,
+MO,429045,25 Mbps/3 Mbps,"WISPER ISP, LLC",Compliant,False,False,1380,1885,False,False
+MS,289037,25 Mbps/3 Mbps,ARISTOTLE UNIFIED COMMUNICATIONS,Compliant,False,False,80,93,False,False
+MS,289039,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,13819,15032,False,False
+MT,489016,25 Mbps/3 Mbps,"BHT INVESTMENT HOLDINGS, LLC",Compliant,False,False,1256,1338,False,False
+MT,489017,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,5342,6218,False,False
+NC,239033,1 Gbps/500 Mbps,"RIVERSTREET MANAGEMENT SERVICES, LLC",Non-compliant (Tier 4),True,True,134,105,True,True
+ND,389011,100 Mbps/20 Mbps,MIDCONTINENT COMMUNICATIONS,Compliant,False,False,1069,1709,False,False
+ND,389025,1 Gbps/500 Mbps,BEK COMMUNICATIONS COOPERATIVE,Compliant,False,False,534,578,False,False
+NE,379035,100 Mbps/20 Mbps,"AMG TECHNOLOGY HOLDINGS, LLC",Compliant,False,False,8768,9489,False,False
+NE,379036,25 Mbps/3 Mbps,"VIAERO WIRELESS TECHNOLOGIES, INC.",Compliant,False,False,56,63,False,False
+NE,379037,25 Mbps/3 Mbps,"INVENTIVE WIRELESS OF NEBRASKA, LLC DBA VISTABEAM",Compliant,False,False,2,2,False,False
+NJ,165120,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,427,516,False,False
+NM,499011,25 Mbps/3 Mbps,ATLANTIC TELE-NETWORK,Compliant,False,False,5706,4665,True,True
+NM,499016,25 Mbps/3 Mbps,"ATN INTERNATIONAL, INC.",Non-compliant (Tier 4),True,False,1476,1627,False,False
+NM,499019,25 Mbps/3 Mbps,"SACRED WIND ENTERPRISES, INC.",Compliant,False,False,869,874,False,False
+NM,499020,25 Mbps/3 Mbps,"ECHO WIRELESS BROADBAND, INC.",Compliant,False,False,,,,
+NM,499021,100 Mbps/20 Mbps,"PLAINS INTERNET, LLC",Compliant,False,False,509,408,True,True
+NM,499022,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,3268,3448,False,False
+NV,559005,25 Mbps/3 Mbps,ATLANTIC TELE-NETWORK,Compliant,False,False,12844,10464,True,True
+NV,559029,100 Mbps/20 Mbps,"CALIFORNIA INTERNET HOLDINGS, L.P.",Compliant,False,False,923,930,False,False
+NV,559030,25 Mbps/3 Mbps,"VALLEY COMMUNICATIONS ASSOCIATION, LLC",Non-compliant (Tier 1),True,False,83,61,True,True
+NY,155130,100 Mbps/20 Mbps,Verizon Communications Inc.,Compliant,False,False,7767,7994,False,False
+NY,159033,100 Mbps/20 Mbps,Delhi Telephone Company,Compliant,False,False,712,722,False,False
+NY,159034,100 Mbps/20 Mbps,"Germantown Telephone Company, Inc.",Compliant,False,False,260,270,False,False
+NY,159035,100 Mbps/20 Mbps,Haefele TV Inc.,Compliant,False,False,667,675,False,False
+NY,159036,100 Mbps/20 Mbps,MTC Cable,Compliant,False,False,1659,1775,False,False
+NY,159038,100 Mbps/20 Mbps,"Atlas Connectivity, LLC",Compliant,False,False,5286,5028,True,False
+NY,159039,100 Mbps/20 Mbps,"Armstrong Holdings, Inc.",Compliant,False,False,6709,6803,False,False
+NY,159040,100 Mbps/20 Mbps,Mid-Hudson Data Corp,Compliant,False,False,459,463,False,False
+NY,159041,25 Mbps/3 Mbps,"Hughes Network Systems, LLC",Compliant,False,False,22305,22939,False,False
+NY,159051,100 Mbps/20 Mbps,"OTSEGO ELECTRIC COOPERATIVE, INC.",Compliant,False,False,1146,1289,False,False
+OH,305062,1 Gbps/500 Mbps,CINCINNATI BELL INC.,Compliant,False,False,20,22,False,False
+OH,309023,1 Gbps/500 Mbps,CINCINNATI BELL INC.,Compliant,False,False,1,2,False,False
+OH,309024,25 Mbps/3 Mbps,"MERCURY BROADBAND, LLC",Compliant,False,False,20,19,True,False
+OH,309025,25 Mbps/3 Mbps,W.A.T.C.H. TV COMPANY,Compliant,False,False,795,754,True,True
+OK,439012,1 Gbps/500 Mbps,PINE TELEPHONE COMPANY,Compliant,False,False,1058,1217,False,False
+OK,439024,1 Gbps/500 Mbps,HILLIARY ACQUISITION CORP 2016 LLC,Compliant,False,False,573,878,False,False
+OK,439062,1 Gbps/500 Mbps,"LAKE REGION TECHNOLOGY & COMMUNICATIONS, LLC",Compliant,False,False,2247,3524,False,False
+OK,439069,1 Gbps/500 Mbps,CROSS TELEPHONE COMPANY LLC,Compliant,False,False,47,50,False,False
+OK,439070,1 Gbps/500 Mbps,ARKANSAS VALLEY ELECTRIC COOPERATIVE CORPORATION,Compliant,False,False,288,326,False,False
+OK,439071,1 Gbps/500 Mbps,EAST CENTRAL OKLAHOMA ELECTRIC COOPERATIVE,Compliant,False,False,7701,7931,False,False
+OK,439072,1 Gbps/500 Mbps,OZARKS ELECTRIC COOPERATIVE,Compliant,False,False,5427,6683,False,False
+OK,439073,25 Mbps/3 Mbps,"AMG TECHNOLOGY HOLDINGS, LLC",Compliant,False,False,4787,7177,False,False
+OK,439074,100 Mbps/20 Mbps,MBO CORPORATION,Compliant,False,False,386,366,True,True
+OK,439075,100 Mbps/20 Mbps,CROSS TELEPHONE COMPANY LLC,Compliant,False,False,210,229,False,False
+OK,439076,25 Mbps/3 Mbps,ARISTOTLE UNIFIED COMMUNICATIONS,Compliant,False,False,3549,2862,True,True
+OK,439077,25 Mbps/3 Mbps,"ATLINK SERVICES, LLC",Compliant,False,False,13657,14069,False,False
+OK,439078,100 Mbps/20 Mbps,"PLAINS INTERNET, LLC",Compliant,False,False,3194,3194,False,False
+OK,439079,1 Gbps/500 Mbps,"SOUTHERN PLAINS CABLE, LLC",Compliant,False,False,664,800,False,False
+OK,439080,1 Gbps/500 Mbps,OKLAHOMA ELECTRIC COOPERATIVE,Compliant,False,False,1460,1549,False,False
+OK,439082,100 Mbps/20 Mbps,"WISPER ISP, LLC",Compliant,False,False,2135,2267,False,False
+OK,439090,25 Mbps/3 Mbps,"ATLINK SERVICES, LLC",Compliant,False,False,3013,3174,False,False
+OR,536129,1 Gbps/500 Mbps,"DOUGLAS ELECTRIC COOPERATIVE, INC.",Compliant,False,False,533,601,False,False
+OR,539020,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,9521,9614,False,False
+PA,175000,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,626,767,False,False
+PA,179033,1 Gbps/500 Mbps,"TRI-CO CONNECTIONS, LLC",Compliant,False,False,7015,6693,True,False
+PA,179034,1 Gbps/500 Mbps,"ARMSTRONG HOLDINGS, INC.",Compliant,False,False,1949,2404,False,False
+PA,179035,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,45100,47133,False,False
+PA,179036,1 Gbps/500 Mbps,"Velocity.Net Communications, Inc.",Non-compliant (Tier 4),True,False,39,5,True,True
+RI,585114,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,150,139,True,True
+SC,249035,25 Mbps/3 Mbps,HORRY TELEPHONE COOPERATIVE,Compliant,False,False,80,83,False,False
+SD,399005,100 Mbps/20 Mbps,MIDCONTINENT COMMUNICATIONS,Compliant,False,False,892,1004,False,False
+TN,299001,1 Gbps/500 Mbps,BEN LOMAND HOLDINGS INC.,Compliant,False,False,171,192,False,False
+TN,299030,1 Gbps/500 Mbps,"GIBSON CONNECT, LLC",Compliant,False,False,217,250,False,False
+TN,299031,1 Gbps/500 Mbps,"HOLSTONCONNECT, LLC",Compliant,False,False,517,512,True,False
+TN,299032,1 Gbps/500 Mbps,MERIWETHER LEWIS CONNECT LLC,Compliant,False,False,290,358,False,False
+TN,299033,1 Gbps/500 Mbps,"POINT BROADBAND FIBER HOLDING, LLC",Compliant,False,False,2049,1775,True,True
+TX,449089,25 Mbps/3 Mbps,"AMG TECHNOLOGY HOLDINGS, LLC",Compliant,False,False,15128,19481,False,False
+TX,449090,25 Mbps/3 Mbps,"ECHO WIRELESS BROADBAND, INC.",Compliant,False,False,,,,
+TX,449091,100 Mbps/20 Mbps,"PLAINS INTERNET, LLC",Compliant,False,False,834,834,False,False
+TX,449092,1 Gbps/500 Mbps,"HILLIARY ACQUISITION CORP. TEXAS, LLC",Compliant,False,False,98,65,True,True
+UT,509014,25 Mbps/3 Mbps,"ATN INTERNATIONAL, INC.",Compliant,False,True,606,785,False,False
+UT,509021,25 Mbps/3 Mbps,"COMMNET WIRELESS, LLC",Non-compliant (Tier 4),True,True,216,234,False,False
+UT,509022,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,2995,3092,False,False
+VA,195040,1 Gbps/500 Mbps,VERIZON COMMUNICATIONS INC.,Compliant,False,False,415,421,False,False
+VA,196141,1 Gbps/500 Mbps,BARC ELECTRIC COOPERATIVE,Compliant,False,False,1734,882,True,True
+VA,199021,1 Gbps/500 Mbps,CENTRAL VIRGINIA ELECTRIC COOPERATIVE,Compliant,False,False,10827,11181,False,False
+VA,199022,1 Gbps/500 Mbps,MECKLENBURG ELECTRIC COOPERATIVE,Compliant,False,False,4595,3964,True,True
+VA,199023,1 Gbps/500 Mbps,PRINCE GEORGE ELECTRIC COOPERATIVE,Compliant,False,False,5287,5107,True,False
+VA,199024,1 Gbps/500 Mbps,"RIVERSTREET MANAGEMENT SERVICES, LLC",Non-compliant (Tier 4),True,True,9761,7212,True,True
+VA,199025,1 Gbps/500 Mbps,"POINT BROADBAND FIBER HOLDING, LLC",Compliant,False,False,6942,6849,True,False
+WA,529025,25 Mbps/3 Mbps,"DECLARATION NETWORKS GROUP, INC",Compliant,False,False,2929,3113,False,False
+WA,529026,25 Mbps/3 Mbps,COMPUTER 5 INC. D/B/A LOCALTEL COMMUNICATIONS,Compliant,False,False,,,,
+WA,529027,25 Mbps/3 Mbps,"NEWMAX, LLC DBA INTERMAX NETWORKS",Compliant,False,False,635,943,False,False
+WA,529028,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,10982,11530,False,False
+WV,209009,1 Gbps/500 Mbps,"HARDY TELECOMMUNICATIONS, INC.",Compliant,False,False,7,11,False,False
+WV,209036,1 Gbps/500 Mbps,"CITYNET WEST VIRGINIA, LLC",Compliant,False,False,898,857,True,False
+WV,209037,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,7057,7764,False,False
+WY,519018,1 Gbps/500 Mbps,NORTHERN ARAPAHO TRIBAL INDUSTRIES,Compliant,False,False,849,708,True,True
+WY,519019,25 Mbps/3 Mbps,BHT HOLDINGS,Compliant,False,False,1795,1845,False,False
+WY,519020,25 Mbps/3 Mbps,UNION TELEPHONE COMPANY,Compliant,False,False,1190,871,True,True
+WY,519021,25 Mbps/3 Mbps,"INVENTIVE WIRELESS OF NEBRASKA, LLC DBA VISTABEAM",Compliant,False,False,1354,1338,True,False
+WY,519022,25 Mbps/3 Mbps,"VIASAT, INC.",Compliant,False,False,9805,10319,False,False
+WY,519023,100 Mbps/20 Mbps,MOUNTAIN WEST TECHNOLOGIES CORPORATION,Compliant,False,False,550,555,False,False
+WY,519028,25 Mbps/3 Mbps,"INVENTIVE WIRELESS OF NEBRASKA, LLC DBA VISTABEAM",Compliant,False,False,690,657,True,False
