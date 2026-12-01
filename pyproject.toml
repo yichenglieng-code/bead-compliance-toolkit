@@ -56,7 +56,7 @@ packages = ["src/bead_data"]
 "schemas" = "bead_data/_schemas"
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "research/wireless-reliability/site-planning"]
 pythonpath = ["src"]
 addopts = "-q"
 

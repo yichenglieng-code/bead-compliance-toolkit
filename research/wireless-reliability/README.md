@@ -2,6 +2,8 @@
 
 The [manufacturing infrastructure proposal](../../docs/fixed-wireless-ai-platform.md) starts on the factory floor. The studies below concern downstream network behavior. Manufacturing evaluation requires station or production records.
 
+For the investment decision, see [Planning rural fixed wireless capacity under a public budget](site-planning/README.md). It includes a state award-data check, a sector planner and a 12-month household outcome verifier.
+
 This experiment tests whether the other devices on a base station help forecast its next 30 seconds of mean downlink throughput. A separate, prespecified primary experiment asks whether three early tests predict the later risk of a low-throughput release. Both results are included.
 
 ## Test results

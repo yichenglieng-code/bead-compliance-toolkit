@@ -1,0 +1,36 @@
+{
+  "group_id": "synthetic-valley",
+  "budget_usd": 1700,
+  "backhaul_capacity_mbps": {"down": [110, 130], "up": [22, 28]},
+  "sectors": [
+    {
+      "id": "north", "candidate_count": 7,
+      "protected_load_mbps": {"down": 20, "up": 4},
+      "new_address_load_mbps": {"down": 5, "up": 1},
+      "current_capacity_mbps": {"down": [55, 65], "up": [11, 15]},
+      "options": [
+        {"id": "connect-seven", "kind": "connect", "addresses": 7, "public_cost_usd": 1050}
+      ]
+    },
+    {
+      "id": "east", "candidate_count": 6,
+      "protected_load_mbps": {"down": 20, "up": 4},
+      "new_address_load_mbps": {"down": 5, "up": 1},
+      "current_capacity_mbps": {"down": [35, 55], "up": [8, 12]},
+      "options": [
+        {"id": "connect-six", "kind": "connect", "addresses": 6, "public_cost_usd": 600},
+        {"id": "upgrade-six", "kind": "upgrade", "addresses": 6, "public_cost_usd": 960,
+         "capacity_mbps": {"down": [51, 65], "up": [10, 15]}}
+      ]
+    },
+    {
+      "id": "west", "candidate_count": 4,
+      "protected_load_mbps": {"down": 20, "up": 4},
+      "new_address_load_mbps": {"down": 5, "up": 1},
+      "current_capacity_mbps": {"down": [40, 50], "up": [8, 12]},
+      "options": [
+        {"id": "connect-four", "kind": "connect", "addresses": 4, "public_cost_usd": 660}
+      ]
+    }
+  ]
+}
