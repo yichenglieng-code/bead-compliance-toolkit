@@ -284,7 +284,7 @@ separate.
 
 ## Fixed wireless manufacturing platform design
 
-The [manufacturing test platform design](docs/fixed-wireless-ai-platform.md) connects factory release management, calibration and test history across product families. Yield investigation and test capacity planning share station adapters and a model evaluation runtime. A manufacturer can export scoped shipment evidence to an ISP.
+The [production test transfer platform](docs/fixed-wireless-ai-platform.md) would let a broadband equipment maker qualify a second radio production line or requalify a changed fixture using the same station adapters and evidence format. An initial reference-data check reproduces 18 published RF comparisons. Factory time savings and model performance await physical testing.
 
 ## Wireless reliability research
 
