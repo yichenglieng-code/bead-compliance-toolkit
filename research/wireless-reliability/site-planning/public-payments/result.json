@@ -1,0 +1,17 @@
+{
+  "program": "Rural Digital Opportunity Fund",
+  "state": "WI",
+  "study_area_code": "339067",
+  "carrier": "AMG TECHNOLOGY INVESTMENT GROUP, LLC D/B/A NEXTLINK INTERNET",
+  "filing_year": 2025,
+  "payment_months_through_2025": 40,
+  "cumulative_net_payments_usd": "298112.43",
+  "cumulative_carrier_reported_deployed_locations": 227,
+  "obligated_speed_tier": "Total 100 Mbps/20 Mbps",
+  "net_paid_usd_per_reported_location": "1313.27",
+  "jan_oct_2026_net_payments_usd_without_paired_deployment": "40952.82",
+  "paying_subscribers": null,
+  "measured_performance": null,
+  "actual_provider_cost_usd": null,
+  "technology_at_reported_locations": null
+}

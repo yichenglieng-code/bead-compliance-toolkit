@@ -1,0 +1,204 @@
+{
+  "group_id": "synthetic-same-service-comparison",
+  "budget_usd": 230000,
+  "backhaul_capacity_mbps": {
+    "down": [
+      180,
+      210
+    ],
+    "up": [
+      38,
+      60
+    ]
+  },
+  "same_service": {
+    "required_address_ids": [
+      "E1",
+      "E2",
+      "W1",
+      "W2"
+    ],
+    "service_promise": {
+      "id": "rural-service-v1",
+      "down_mbps": 100,
+      "up_mbps": 20,
+      "max_latency_ms": 100,
+      "min_uptime_basis_points": 9900,
+      "max_monthly_bill_cents": 6500,
+      "delivery_by": "2027-12-31",
+      "service_term_months": 120
+    },
+    "baseline_decisions": {
+      "east": "full-replacement",
+      "west": "full-replacement"
+    }
+  },
+  "sectors": [
+    {
+      "id": "east",
+      "candidate_count": 4,
+      "minimum_new_addresses": 2,
+      "protected_load_mbps": {
+        "down": 70,
+        "up": 15
+      },
+      "new_address_load_mbps": {
+        "down": 10,
+        "up": 2
+      },
+      "current_capacity_mbps": {
+        "down": [
+          90,
+          120
+        ],
+        "up": [
+          19,
+          25
+        ]
+      },
+      "options": [
+        {
+          "id": "full-replacement",
+          "kind": "upgrade",
+          "addresses": 2,
+          "address_ids": [
+            "E1",
+            "E2"
+          ],
+          "public_cost_usd": 92000,
+          "service_promise_id": "rural-service-v1",
+          "promise_verified": true,
+          "capacity_mbps": {
+            "down": [
+              150,
+              180
+            ],
+            "up": [
+              30,
+              50
+            ]
+          },
+          "service_promise_sha256": "b857bccf38a93c669c48734a575ab2600e20d82387089e0fd546128b07da9747",
+          "full_term_public_cost_verified": true,
+          "offer_status": "executable",
+          "offer_evidence_ref": "synthetic-offer/east/full-replacement"
+        },
+        {
+          "id": "leased-capacity",
+          "kind": "connect",
+          "addresses": 2,
+          "address_ids": [
+            "E1",
+            "E2"
+          ],
+          "public_cost_usd": 65000,
+          "service_promise_id": "rural-service-v1",
+          "promise_verified": true,
+          "service_promise_sha256": "b857bccf38a93c669c48734a575ab2600e20d82387089e0fd546128b07da9747",
+          "full_term_public_cost_verified": true,
+          "offer_status": "executable",
+          "offer_evidence_ref": "synthetic-offer/east/leased-capacity"
+        },
+        {
+          "id": "different-streets",
+          "kind": "connect",
+          "addresses": 2,
+          "address_ids": [
+            "E3",
+            "E4"
+          ],
+          "public_cost_usd": 30000,
+          "service_promise_id": "rural-service-v1",
+          "promise_verified": true,
+          "service_promise_sha256": "b857bccf38a93c669c48734a575ab2600e20d82387089e0fd546128b07da9747",
+          "full_term_public_cost_verified": true,
+          "offer_status": "executable",
+          "offer_evidence_ref": "synthetic-offer/east/different-streets"
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "candidate_count": 4,
+      "minimum_new_addresses": 2,
+      "protected_load_mbps": {
+        "down": 70,
+        "up": 15
+      },
+      "new_address_load_mbps": {
+        "down": 10,
+        "up": 2
+      },
+      "current_capacity_mbps": {
+        "down": [
+          90,
+          120
+        ],
+        "up": [
+          19,
+          25
+        ]
+      },
+      "options": [
+        {
+          "id": "full-replacement",
+          "kind": "upgrade",
+          "addresses": 2,
+          "address_ids": [
+            "W1",
+            "W2"
+          ],
+          "public_cost_usd": 104000,
+          "service_promise_id": "rural-service-v1",
+          "promise_verified": true,
+          "capacity_mbps": {
+            "down": [
+              150,
+              180
+            ],
+            "up": [
+              30,
+              50
+            ]
+          },
+          "service_promise_sha256": "b857bccf38a93c669c48734a575ab2600e20d82387089e0fd546128b07da9747",
+          "full_term_public_cost_verified": true,
+          "offer_status": "executable",
+          "offer_evidence_ref": "synthetic-offer/west/full-replacement"
+        },
+        {
+          "id": "leased-capacity",
+          "kind": "connect",
+          "addresses": 2,
+          "address_ids": [
+            "W1",
+            "W2"
+          ],
+          "public_cost_usd": 79000,
+          "service_promise_id": "rural-service-v1",
+          "promise_verified": true,
+          "service_promise_sha256": "b857bccf38a93c669c48734a575ab2600e20d82387089e0fd546128b07da9747",
+          "full_term_public_cost_verified": true,
+          "offer_status": "executable",
+          "offer_evidence_ref": "synthetic-offer/west/leased-capacity"
+        },
+        {
+          "id": "different-streets",
+          "kind": "connect",
+          "addresses": 2,
+          "address_ids": [
+            "W3",
+            "W4"
+          ],
+          "public_cost_usd": 30000,
+          "service_promise_id": "rural-service-v1",
+          "promise_verified": true,
+          "service_promise_sha256": "b857bccf38a93c669c48734a575ab2600e20d82387089e0fd546128b07da9747",
+          "full_term_public_cost_verified": true,
+          "offer_status": "executable",
+          "offer_evidence_ref": "synthetic-offer/west/different-streets"
+        }
+      ]
+    }
+  ]
+}

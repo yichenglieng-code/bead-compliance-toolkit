@@ -1,0 +1,27 @@
+# Wisconsin rural broadband payments and reported deployment
+
+USAC paid **$298,112.43** to AMG Technology Investment Group (Nextlink) under the Rural Digital Opportunity Fund for Wisconsin study area **339067** through 2025. USAC’s filing-year 2025 data record **227 cumulative carrier-reported deployed locations** in the 100/20 Mbps obligation tier. The two series give **$1,313.27 in cumulative support per reported location** at this filing. This is a descriptive ratio during deployment. A location enters the deployment series when the carrier reports making service available. Active subscriptions, measured speeds, last-mile technology, operator expenditure and savings require separate evidence. [USAC data definitions](https://www.usac.org/high-cost/resources/tools/) · [HUBB deployment reporting](https://www.usac.org/high-cost/annual-requirements/submit-data-in-the-hubb/)
+
+The local CSVs are the exact public extracts retrieved on November 30, 2026. Their common key is Wisconsin, RDOF and study area 339067. Each month appears once, including zero-payment months. The check sums net payments for each year, reconciles the amounts to USAC’s annual and cumulative disbursements, and reconciles the two deployment fields to the speed-tier table. Both deployment tables draw on carrier filings. January–October 2026 adds **$40,952.82** in payments. The paired deployment series ends with filing year 2025, so the ratio uses payments through 2025. [Monthly disbursements](https://opendata.usac.org/d/w6qn-gx72) · [CAF disbursements and deployed locations](https://opendata.usac.org/d/hghw-69cg) · [Deployments by obligated speed tier](https://opendata.usac.org/d/99nv-p7fk)
+
+Wisconsin’s July 2026 report separately lists **27 completed of 366** for AMG using the National Broadband Funding Map as of December 31, 2025. The public extracts used here do not resolve the difference from USAC’s 227. Cite the reporting system and vintage with either figure. These RDOF records also have no BEAD project identifier or allocation of payments to individual premises. They cannot establish payments, activations or performance under Wisconsin’s BEAD awards. [Wisconsin Table 9, page 29](https://psc.wi.gov/Documents/broadband/2026GovernorsTaskForceonBroabandAccessAnnualReport.pdf#page=29)
+
+Run from this directory using Python 3.11 or later. The first two commands work offline. The third retrieves the same scoped queries from USAC into a separate directory using curl and checks the returned data. USAC may revise historical figures.
+
+```sh
+python3 verify.py
+python3 -m unittest discover -p 'test_*.py'
+python3 verify.py --fetch /tmp/wi-rdof-refresh
+```
+
+## Historical BEAD comparisons in Wisconsin
+
+**Same project and service commitments.** Bayfield Wireless Ashland North Fixed Wireless (`CM61-BEAD-WI-51W001`) has the same 63 FCC location IDs in Wisconsin’s December 2025 and June 2026 workbooks. Matching the `WI_fp_locations` rows by project and location also gives identical eligibility classes, access technology, anticipated upload/download speeds and low-latency flags. The project records retain the same recipient UEI and estimated performance dates, January 1, 2026 through September 1, 2029. The published BEAD amount increased from **$30,696 to $76,703**, and the match from $10,289 to $25,629. The February 9 award table already lists $76,703. These documents establish a $46,007 change in the recorded award. They do not identify two competing quotes, explain the revision, or report actual payments or deliveries. [December workbook, PSC 569147](https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=569147) · [February award table, page 9](https://content.govdelivery.com/attachments/WIPSC/2026/02/16/file_attachments/3555392/Wisconsin%20BEAD%20Award%20Summary%20Table_2_9_2026.pdf#page=9) · [June workbook](https://psc.wi.gov/Documents/broadband/ApprovedBEADAwardData%28June%2017%2c2026%29.xlsx)
+
+**Replacement awards for a documented cohort.** Wisconsin cancelled Country Wireless’s conditional fixed-wireless award for 1,085 locations (`CM61-BEAD-WI-53W001`, $1,017,730) after the provider failed to meet a participation condition. The Commission identified the same 1,085 locations for replacement awards. Three fiber projects would cover 910 locations, and satellite would cover 175. Wisconsin awarded **$9,484,294** in replacement funds, **$8,466,564 above the initial award**. The initial proposal became ineligible and the replacement technologies changed. This documents public funding exposure from a failed award. A claim about savings from a planning method would require contemporaneous executable alternatives and comparable service requirements. [Original project workbook](https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=569147) · [PSC replacement decision, Table 1](https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=594514)
+
+Download the December and June workbooks linked above. The following command verifies their SHA-256 hashes, traces the 1,085 original IDs to their four destinations and checks the 63 Bayfield records individually. The replacement amounts in the script transcribe Table 1 of the decision. For the two replacement projects that also serve other locations, Table 1 isolates the funds assigned to the former Country Wireless cohort. The result contains aggregate counts and omits the FCC location IDs.
+
+```sh
+python3 verify_reaward.py /path/to/december.xlsx /path/to/june.xlsx
+```

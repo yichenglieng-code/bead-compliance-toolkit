@@ -11,6 +11,7 @@ import hashlib
 import itertools
 import json
 from dataclasses import dataclass
+from datetime import date
 from fractions import Fraction
 from pathlib import Path
 
@@ -68,13 +69,125 @@ def describe(choices):
     }
 
 
+def fingerprint(value):
+    encoded = json.dumps(value, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def named_addresses(values, label):
+    if not isinstance(values, list) or any(not isinstance(v, str) or not v.strip() for v in values):
+        raise ValueError(f"{label} requires a list of nonempty pseudonymous address IDs")
+    if len(values) != len(set(values)):
+        raise ValueError(f"{label} contains duplicate addresses")
+    return frozenset(values)
+
+
+def compare_same_service(spec, sectors, eligible_menus, feasible):
+    """Find the minimum screened quote for exactly the preregistered addresses and service."""
+    target = named_addresses(spec["required_address_ids"], "required_address_ids")
+    promise = spec["service_promise"]
+    promise_id = promise["id"]
+    if not isinstance(promise_id, str) or not promise_id.strip():
+        raise ValueError("missing service promise ID")
+    for key in (
+        "down_mbps",
+        "up_mbps",
+        "max_latency_ms",
+        "max_monthly_bill_cents",
+        "min_uptime_basis_points",
+    ):
+        value = integer(promise[key], key)
+        if (key in ("down_mbps", "up_mbps", "max_latency_ms") and value == 0) or (
+            key == "min_uptime_basis_points" and value > 10000
+        ):
+            raise ValueError(f"{key} outside valid range")
+    if date.fromisoformat(promise["delivery_by"]).isoformat() != promise["delivery_by"]:
+        raise ValueError("delivery_by must be an ISO calendar date")
+    if integer(promise["service_term_months"], "service_term_months") == 0:
+        raise ValueError("service_term_months must be positive")
+    promise_hash = fingerprint(promise)
+    baseline_ids = spec["baseline_decisions"]
+    if set(baseline_ids) != {s["id"] for s in sectors}:
+        raise ValueError("baseline_decisions must identify an option in every sector")
+
+    owners = set()
+    named_menus = []
+    unavailable = []
+    for sector, menu in zip(sectors, eligible_menus, strict=True):
+        footprints = {"keep": frozenset()}
+        sector_addresses = set()
+        for quote in sector.get("options", []):
+            quote_id = quote["id"]
+            values = quote.get("address_ids")
+            addresses = None if values is None else named_addresses(values, quote_id)
+            if addresses is not None:
+                if len(addresses) != quote["addresses"]:
+                    raise ValueError(f"{quote_id}: named addresses disagree with quoted count")
+                sector_addresses.update(addresses)
+            verified = quote.get("promise_verified", False)
+            cost_verified = quote.get("full_term_public_cost_verified", False)
+            if type(verified) is not bool or type(cost_verified) is not bool:
+                raise ValueError(f"{quote_id}: invalid promise or public cost verification")
+            offer_evidence = quote.get("offer_evidence_ref")
+            if (
+                addresses is None
+                or not verified
+                or not cost_verified
+                or quote.get("offer_status") != "executable"
+                or not isinstance(offer_evidence, str)
+                or not offer_evidence.strip()
+                or quote.get("service_promise_id") != promise_id
+                or quote.get("service_promise_sha256") != promise_hash
+            ):
+                unavailable.append({"sector": sector["id"], "option": quote_id})
+            elif addresses <= target:
+                footprints[quote_id] = addresses
+        if len(sector_addresses) > sector["candidate_count"] or owners & sector_addresses:
+            raise ValueError("named candidate pools must be disjoint and fit the sector count")
+        owners.update(sector_addresses)
+        # Sector candidate pools are disjoint, so exact matching also works at the sector level.
+        required = target & sector_addresses
+        named_menus.append([c for c in menu if footprints.get(c.option) == required])
+
+    address_hash = fingerprint(sorted(target))
+    result = {
+        "target_address_count": len(target),
+        "address_set_sha256": address_hash,
+        "service_promise_id": promise_id,
+        "service_promise_sha256": promise_hash,
+        "unverified_scope_or_promise": unavailable,
+        "baseline": None,
+        "lowest_screened_quote_plan": None,
+        "baseline_minus_lowest_public_quote_usd": None,
+    }
+    if target - owners:
+        return dict(result, status="no_screened_plan_for_required_addresses")
+    best = None
+    best_rank = None
+    for choices in itertools.product(*named_menus):
+        if not feasible(choices):
+            continue
+        cost = sum(c.cost for c in choices)
+        rank = cost, tuple(c.option for c in choices)
+        if best_rank is None or rank < best_rank:
+            best_rank, best = rank, choices
+        if all(c.option == baseline_ids[c.sector] for c in choices):
+            result["baseline"] = describe(choices)
+    if best is None:
+        return dict(result, status="no_screened_plan_for_required_addresses")
+    result["lowest_screened_quote_plan"] = describe(best)
+    if result["baseline"] is None:
+        return dict(result, status="baseline_unverified_or_infeasible")
+    result["baseline_minus_lowest_public_quote_usd"] = (
+        result["baseline"]["public_cost_usd"] - best_rank[0]
+    )
+    return dict(result, status="compared")
+
+
 def plan(group):
     budget = integer(group["budget_usd"], "budget_usd")
     backhaul = capacity_floor(group.get("backhaul_capacity_mbps"))
-    fingerprint = hashlib.sha256(
-        json.dumps(group, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
-    ).hexdigest()
-    result = {"group_id": group["group_id"], "input_sha256": fingerprint, "screened_out": []}
+    result = {"group_id": group["group_id"], "input_sha256": fingerprint(group), "screened_out": []}
     if backhaul is None:
         return dict(result, status="review_required", reason="Missing backhaul capacity")
     sectors = group["sectors"]
@@ -147,6 +260,12 @@ def plan(group):
         [choice for choice in menu if choice.addresses >= minimum]
         for menu, minimum in zip(menus, minimums, strict=True)
     ]
+    if "same_service" in group:
+        comparison = compare_same_service(group["same_service"], sectors, eligible_menus, feasible)
+        status = (
+            "planned" if comparison["lowest_screened_quote_plan"] is not None else "review_required"
+        )
+        return dict(result, status=status, same_service=comparison)
     best = min(
         (p for p in itertools.product(*eligible_menus) if feasible(p)), key=rank, default=None
     )

@@ -1,0 +1,41 @@
+{
+  "stage": "published_award",
+  "country_wireless": {
+    "original_location_ids_matched": 1085,
+    "initial_conditional_award_usd": 1017730,
+    "replacement_awards_usd": 9484294,
+    "award_increase_usd": 8466564,
+    "replacement_projects": [
+      {
+        "project_id": "CM61-BEAD-WI-14F018",
+        "name": "Brightspeed Clark Taylor Fiber",
+        "reassigned_locations": 270,
+        "cohort_award_usd": 1800594
+      },
+      {
+        "project_id": "CM61-BEAD-WI-15F006",
+        "name": "Mosaic Clark Taylor Fiber",
+        "reassigned_locations": 550,
+        "cohort_award_usd": 6874450
+      },
+      {
+        "project_id": "CM61-BEAD-WI-27F005",
+        "name": "Norvado Price South Fiber",
+        "reassigned_locations": 90,
+        "cohort_award_usd": 546750
+      },
+      {
+        "project_id": "CM61-BEAD-WI-55L002",
+        "name": "SpaceX Nonpriority",
+        "reassigned_locations": 175,
+        "cohort_award_usd": 262500
+      }
+    ]
+  },
+  "bayfield_ashland_north": {
+    "unchanged_location_ids_and_service_commitments": 63,
+    "december_published_award_usd": 30696,
+    "june_published_award_usd": 76703
+  },
+  "attributable_platform_savings_usd": null
+}

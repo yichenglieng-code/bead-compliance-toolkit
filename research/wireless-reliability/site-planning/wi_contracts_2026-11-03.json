@@ -1,0 +1,89 @@
+{
+  "letter_date": "2026-11-03",
+  "scope": "fixed-wireless agreements listed in Wisconsin PSC document 617220",
+  "agreement_count": 6,
+  "id_conflicts": 1,
+  "june_planned_locations": 4772,
+  "original_award_usd": 6071590,
+  "public_disbursed_by_letter_date_usd": 0,
+  "verified_new_households": null,
+  "savings_attributable_to_platform_usd": null,
+  "projects": [
+    {
+      "project": "Bug Tussel Ashland Iron Fixed Wireless",
+      "award_workbook_id": "CM61-BEAD-WI-41W002",
+      "termination_letter_id": "CM61-BEAD-WI-41W002",
+      "id_matches": true,
+      "planned_locations_in_june": 852,
+      "original_award_usd": 1208898,
+      "q3_report_psc_id": "615242",
+      "recipient_award_spend_through_september_usd": 0,
+      "recipient_match_spend_through_september_usd": 0
+    },
+    {
+      "project": "Bug Tussel Calumet Fond du Lac Green Lake Waushara Fixed Wireless",
+      "award_workbook_id": "CM61-BEAD-WI-41W005",
+      "termination_letter_id": "CM61-BEAD-WI-41W005",
+      "id_matches": true,
+      "planned_locations_in_june": 2562,
+      "original_award_usd": 3095909,
+      "q3_report_psc_id": "615245",
+      "recipient_award_spend_through_september_usd": 0,
+      "recipient_match_spend_through_september_usd": 0
+    },
+    {
+      "project": "Bug Tussel Manitowoc Sheboygan Fixed Wireless",
+      "award_workbook_id": "CM61-BEAD-WI-41W013",
+      "termination_letter_id": "CM61-BEAD-WI-41W013",
+      "id_matches": true,
+      "planned_locations_in_june": 326,
+      "original_award_usd": 446050,
+      "q3_report_psc_id": "615249",
+      "recipient_award_spend_through_september_usd": 0,
+      "recipient_match_spend_through_september_usd": 0
+    },
+    {
+      "project": "Bug Tussel Shawano Fixed Wireless",
+      "award_workbook_id": "CM61-BEAD-WI-41W018",
+      "termination_letter_id": "CM61-BEAD-WI-41W018",
+      "id_matches": true,
+      "planned_locations_in_june": 85,
+      "original_award_usd": 161230,
+      "q3_report_psc_id": "615252",
+      "recipient_award_spend_through_september_usd": 0,
+      "recipient_match_spend_through_september_usd": 0
+    },
+    {
+      "project": "Bug Tussel Winnebago Fixed Wireless",
+      "award_workbook_id": "CM61-BEAD-WI-41W021",
+      "termination_letter_id": "CM61-BEAD-WI-41W021",
+      "id_matches": true,
+      "planned_locations_in_june": 249,
+      "original_award_usd": 284726,
+      "q3_report_psc_id": "615253",
+      "recipient_award_spend_through_september_usd": 0,
+      "recipient_match_spend_through_september_usd": 0
+    },
+    {
+      "project": "Bug Tussel Brown Oconto Kewaunee Fixed Wireless",
+      "award_workbook_id": "CM61-BEAD-WI-41W003",
+      "termination_letter_id": "CM61-BEAD-WI-41W013",
+      "id_matches": false,
+      "planned_locations_in_june": 698,
+      "original_award_usd": 874777,
+      "q3_report_psc_id": "615244",
+      "recipient_award_spend_through_september_usd": 0,
+      "recipient_match_spend_through_september_usd": 0
+    }
+  ],
+  "award_workbook_sha256": "021e66f05e69921209975a9bc0b0446b8a8393d721e414f994eec9cf209f3c55",
+  "document_sha256_by_psc_id": {
+    "617220": "28485f8f19b00efd34d8e26d93a54efd113bfb6264c530b0401880b5cdd6a446",
+    "615242": "a55ae415dc69aea92bba25414c710f313c6e4244e77e2b3ca7e59c068c38b740",
+    "615244": "9ee1338c60d33f6f86dee139a4d6091c5f0b16c2531ba665cb77c13abbe7a882",
+    "615245": "8d0eb1cff62a737c869800dc7f96f01ad5c2aff6d9883b5f7be26e118f0eee96",
+    "615249": "90fbee8e7b8ef5510d4d2acbbe01a714fb56014d4673ef18ddb74c19283a8ad8",
+    "615252": "7f25b688a2650d2f9d3e707276cbe8e39872855a10048b966f497549a3b944e2",
+    "615253": "ac3754256b606962d0fd7b1181566bd55c53379fb3db7b5bc8350a3d6b6495a9"
+  }
+}

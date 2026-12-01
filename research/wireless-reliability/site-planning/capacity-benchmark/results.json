@@ -1,0 +1,256 @@
+{
+  "revision": "bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b",
+  "sources": {
+    "fit": {
+      "candidate_files": 504,
+      "present_files": 500,
+      "inventory_sha256": "99c659dd01a608aaa60adedfe1cab0c9f25c554866fef5f7c2c9f78b8ef2807f"
+    },
+    "calibrate": {
+      "candidate_files": 504,
+      "present_files": 440,
+      "inventory_sha256": "97f777b5689983f2e9263cd9926da8586229f9b510c75b4171ff91163ca38d68"
+    },
+    "test": {
+      "candidate_files": 144,
+      "present_files": 143,
+      "inventory_sha256": "7129f8fa2a54de7ef519043545ef22f3074b064eaed5cd2157b4271b83df4b77"
+    }
+  },
+  "target_mbps": 3.720822,
+  "split_sizes": {
+    "fit": {
+      "decisions": 1181,
+      "station_sessions": 77
+    },
+    "calibrate": {
+      "decisions": 1010,
+      "station_sessions": 65
+    },
+    "test": {
+      "decisions": 375,
+      "station_sessions": 23
+    }
+  },
+  "observed_at_or_above_target": 185,
+  "methods": {
+    "persistence": {
+      "calibration_correction_mbps": -0.07601,
+      "all": {
+        "decisions": 375,
+        "accepted": 180,
+        "successful": 173,
+        "false_safe": 7,
+        "coverage": 0.48,
+        "false_safe_risk": 0.038889
+      },
+      "groups": {
+        "sched0_tr2": {
+          "decisions": 32,
+          "accepted": 30,
+          "successful": 30,
+          "false_safe": 0,
+          "coverage": 0.9375,
+          "false_safe_risk": 0.0
+        },
+        "sched0_tr10": {
+          "decisions": 34,
+          "accepted": 30,
+          "successful": 28,
+          "false_safe": 2,
+          "coverage": 0.882353,
+          "false_safe_risk": 0.066667
+        },
+        "sched0_tr18": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched0_tr26": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched1_tr2": {
+          "decisions": 34,
+          "accepted": 30,
+          "successful": 28,
+          "false_safe": 2,
+          "coverage": 0.882353,
+          "false_safe_risk": 0.066667
+        },
+        "sched1_tr10": {
+          "decisions": 32,
+          "accepted": 30,
+          "successful": 30,
+          "false_safe": 0,
+          "coverage": 0.9375,
+          "false_safe_risk": 0.0
+        },
+        "sched1_tr18": {
+          "decisions": 33,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched1_tr26": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched2_tr2": {
+          "decisions": 34,
+          "accepted": 30,
+          "successful": 28,
+          "false_safe": 2,
+          "coverage": 0.882353,
+          "false_safe_risk": 0.066667
+        },
+        "sched2_tr10": {
+          "decisions": 32,
+          "accepted": 30,
+          "successful": 29,
+          "false_safe": 1,
+          "coverage": 0.9375,
+          "false_safe_risk": 0.033333
+        },
+        "sched2_tr18": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched2_tr26": {
+          "decisions": 16,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        }
+      }
+    },
+    "multi_device_ridge": {
+      "calibration_correction_mbps": -0.20439,
+      "all": {
+        "decisions": 375,
+        "accepted": 182,
+        "successful": 174,
+        "false_safe": 8,
+        "coverage": 0.485333,
+        "false_safe_risk": 0.043956
+      },
+      "groups": {
+        "sched0_tr2": {
+          "decisions": 32,
+          "accepted": 30,
+          "successful": 30,
+          "false_safe": 0,
+          "coverage": 0.9375,
+          "false_safe_risk": 0.0
+        },
+        "sched0_tr10": {
+          "decisions": 34,
+          "accepted": 32,
+          "successful": 30,
+          "false_safe": 2,
+          "coverage": 0.941176,
+          "false_safe_risk": 0.0625
+        },
+        "sched0_tr18": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched0_tr26": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched1_tr2": {
+          "decisions": 34,
+          "accepted": 32,
+          "successful": 30,
+          "false_safe": 2,
+          "coverage": 0.941176,
+          "false_safe_risk": 0.0625
+        },
+        "sched1_tr10": {
+          "decisions": 32,
+          "accepted": 30,
+          "successful": 30,
+          "false_safe": 0,
+          "coverage": 0.9375,
+          "false_safe_risk": 0.0
+        },
+        "sched1_tr18": {
+          "decisions": 33,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched1_tr26": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched2_tr2": {
+          "decisions": 34,
+          "accepted": 25,
+          "successful": 23,
+          "false_safe": 2,
+          "coverage": 0.735294,
+          "false_safe_risk": 0.08
+        },
+        "sched2_tr10": {
+          "decisions": 32,
+          "accepted": 32,
+          "successful": 31,
+          "false_safe": 1,
+          "coverage": 1.0,
+          "false_safe_risk": 0.03125
+        },
+        "sched2_tr18": {
+          "decisions": 32,
+          "accepted": 0,
+          "successful": 0,
+          "false_safe": 0,
+          "coverage": 0.0,
+          "false_safe_risk": null
+        },
+        "sched2_tr26": {
+          "decisions": 16,
+          "accepted": 1,
+          "successful": 0,
+          "false_safe": 1,
+          "coverage": 0.0625,
+          "false_safe_risk": 1.0
+        }
+      }
+    }
+  }
+}

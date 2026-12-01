@@ -2,16 +2,41 @@
 
 **Decision.** An ISP has funding to connect a defined set of rural addresses. Which sectors can take new customers on existing equipment, which need an upgrade first, and where is there too little evidence to proceed? The planner compares priced alternatives that protect existing customers at peak load. The public outcome is the number of previously underserved or unserved households that actually receive reliable service for the money spent.
 
+## What the public evidence changes
+
+| Decision | Evidence | Use in planning |
+| --- | --- | --- |
+| What happens if the lowest-priced provider cannot deliver? | Wisconsin cancelled Country Wireless’s conditional award of $1,017,730 after a participation condition went unmet. It approved $9,484,294 to cover the same 1,085 locations with three fiber projects and one satellite project. | The $8,466,564 increase in approved funding measures the exposure in this specific case. The planner requires an executable offer and a document reference before including its price. The cancelled award cannot establish achievable savings. [PSC replacement decision, p. 1](https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=594514) · [Award comparison](public-payments/README.md#historical-bead-comparisons-in-wisconsin) |
+| Can the June Wisconsin award be treated as money paid? | On November 3 the Wisconsin PSC terminated agreements covering six fixed-wireless projects originally awarded **$6,071,590 for 4,772 planned locations**. Its letter records zero disbursements. Six recipient reports also record zero cumulative award and match spending through September 30. One project ID is duplicated in the letter; the two names and amounts are distinct and match separate workbook rows. | Flag these six agreements before using a June budget. A new award or reallocation needs its own record. The other projects and households' present connectivity are outside the letter's scope. [PSC decision, pp. 1–2](https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=617220) · [Row-level reconciliation and source hashes](wi_contracts_2026-11-03.json) |
+| Can actual public payments be verified independently of an award? | For a separate Wisconsin **RDOF** study area, 40 monthly USAC payment records reconcile to $298,112.43 through 2025. Public deployment sources report different counts (227 and 27); neither provides subscription, bill or quality records. | Keep the amount and reporting vintage. Leave verified household outcomes and BEAD payments unresolved. [Payment check and offline inputs](public-payments/README.md) |
+| Should the AI model authorize more load? | In 375 held-out lab decisions a calibrated baseline admitted 180 windows, with 7 below target. The model admitted 182, with 8 below target. | Keep the baseline as the research comparator. Neither model qualifies a field sector to take additional families. Measurements cover aggregate downlink in a six-device testbed. [Protocol and results](capacity-benchmark/README.md) |
+| Do the alternative quotes buy equivalent service? | The planner locks the **exact addresses**, speed, latency, uptime, total retail price ceiling, delivery deadline and service term. It requires confirmation that each quote covers the public cost for the full term. If the baseline fails a constraint or lacks evidence, the difference stays blank. | In the synthetic example, quotes for the same four addresses over an illustrative 120 months are $196,000 and $144,000. Actual public savings remain unmeasured. [Example inputs](same_service_example.json) |
+
+For the decision letter, join on unique project name **and** award amount and display both printed IDs. Brown Oconto Kewaunee is W003 in the workbook; the termination letter prints W013 for both it and Manitowoc Sheboygan. The state explicitly cites the missing performance bond as the reason for termination. This example tests the accounting pipeline and does not attribute the termination to wireless capacity or to use of the platform.
+
 ## Run the reference implementation
 
-From this directory, run the following with Python 3.11 or newer. All three tools use the standard library. Each produces JSON. The Wisconsin workbook is the only download.
+For a real quote comparison, an engineer records the applicable signed quote and authorization in `offer_evidence_ref`, confirms the offer is executable on the decision date, and verifies that the quoted public share includes installation, lease, maintenance, remediation and platform costs as applicable over the promised term. The planner checks the recorded status and reference; authenticating the underlying documents is the reviewer's responsibility.
+
+From this directory, run the following with Python 3.11 or newer. Each command-line tool produces JSON. The first group uses only the standard library.
 
 ```sh
 curl -fL 'https://psc.wi.gov/Documents/broadband/BEADAwardSummary%28June%2017%2c%202026%29.xlsx' -o /tmp/wi-bead-2026-06-17.xlsx
 python3 wi_awards.py /tmp/wi-bead-2026-06-17.xlsx
 python3 plan.py example.json
+python3 plan.py same_service_example.json
 python3 verify_outcomes.py outcomes_example.json
+python3 public-payments/verify.py
 python3 -m unittest discover -s . -p 'test_*.py'
+```
+
+To verify the Wisconsin decision directly against the seven signed or filed source PDFs, use the pinned text extractor. `--fetch` fills a local cache through curl; later offline runs omit it. Both the workbook and the PDFs are checked against their recorded hashes before parsing.
+
+```sh
+python3.11 -m venv /tmp/wi-psc-docs-env
+/tmp/wi-psc-docs-env/bin/python -m pip install pypdf==6.1.3
+/tmp/wi-psc-docs-env/bin/python wi_contracts.py /tmp/wi-bead-2026-06-17.xlsx /tmp/wi-psc-docs --fetch > /tmp/wi-contracts.json
+cmp /tmp/wi-contracts.json wi_contracts_2026-11-03.json
 ```
 
 | Stage | Input and observed result |
