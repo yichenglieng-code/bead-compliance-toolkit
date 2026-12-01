@@ -1,0 +1,33 @@
+{
+  "alert_thresholds": {
+    "baseline": 0.06632596182155963,
+    "candidate": 0.12450017577612849,
+    "own_only": 0.07035642620077785
+  },
+  "audit": {
+    "excluded_across_split_boundary": 2,
+    "input_rows": 365345,
+    "test_start": "2024-03-16",
+    "validation_start": "2023-10-11"
+  },
+  "calibration_brier": {
+    "full_boost": 0.040439752206662904,
+    "full_logistic": 0.0413133027323676,
+    "own_boost": 0.04808565011825078,
+    "own_logistic": 0.04680273027125367,
+    "prior": 0.04917127388174735,
+    "rule_logistic": 0.042490182476868234
+  },
+  "counts": {
+    "test_candidates": 1162,
+    "training": 3838,
+    "validation": 638
+  },
+  "forecasts_sha256": "d39b422652a09c26cddf4d2d2e9878cb3b2a5bc6bc34885c9017e25aadeedb6e",
+  "methods": {
+    "baseline": "rule_logistic",
+    "candidate": "full_boost",
+    "own_only": "own_logistic"
+  },
+  "protocol_sha256": "7e611b5b1d817429758d811d76d44e43c2ddf72c167d313f7a7bcabcff8a7482"
+}

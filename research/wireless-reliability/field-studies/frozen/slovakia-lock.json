@@ -1,0 +1,37 @@
+{
+  "alert_thresholds": {
+    "baseline": 0.3590124043331133,
+    "candidate": 0.355586235351816,
+    "own_only": 0.3590124043331133
+  },
+  "audit": {
+    "below_minimum_training_sites": 2,
+    "duplicate_keys": 0,
+    "excluded_across_split_boundary": 146,
+    "excluded_without_exact_neighbors": 266,
+    "input_rows": 151026,
+    "sector_keys": 75,
+    "test_start": "2023-10-19",
+    "validation_start": "2023-10-12"
+  },
+  "calibration_brier": {
+    "full_boost": 0.07266761277613021,
+    "full_logistic": 0.07520189960514648,
+    "own_boost": 0.07269513649065419,
+    "own_logistic": 0.07516633305531585,
+    "prior": 0.10243762502546049,
+    "rule_logistic": 0.08125189437737326
+  },
+  "counts": {
+    "test_candidates": 39134,
+    "training": 47012,
+    "validation": 42926
+  },
+  "forecasts_sha256": "41650e91b87189ef5a496dc0d7108d25a274527dc86fbee2ea1121a5713de83b",
+  "methods": {
+    "baseline": "own_boost",
+    "candidate": "full_boost",
+    "own_only": "own_boost"
+  },
+  "protocol_sha256": "7e611b5b1d817429758d811d76d44e43c2ddf72c167d313f7a7bcabcff8a7482"
+}
