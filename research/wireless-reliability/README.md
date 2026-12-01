@@ -18,6 +18,8 @@ The next-30-second gain over the last cell mean was 0.01907 Mbps, with a 95% pai
 
 The [residential wireless field study and alert tool](field-studies/README.md) extends the work to hourly CPE readings from Buffalo and 15-minute sector load in a Slovak commercial LTE network.
 
+The [proposed firmware rollout design](rollout-design.md) describes how operators could compare pilot and control devices, when the tool should request more evidence, and how to test whether an AI model improves the decision to hold the next batch.
+
 ## Data for follow-up studies
 
 The [public data catalog with a Chinese quick start](data-library/README.md) covers household CPE telemetry, commercial sector load, labeled testbed faults and broadband measurements. It includes source links, access conditions and a verified download manifest.
