@@ -1,0 +1,409 @@
+[
+  {
+    "path": "5gophers/release.zip",
+    "bytes": 241702,
+    "sha256": "fee5847261d8140de30fd082d2fca8e31c4b2cea7c3b4fd2731e7c58efe5f3d9",
+    "method": "direct",
+    "url": "https://drive.usercontent.google.com/download?id=1lmyDBMJEK9aCGcbd9CxHyDu4hxvyLyif&export=download"
+  },
+  {
+    "path": "arahaul/README.md",
+    "bytes": 7792,
+    "sha256": "fb35003bd68aad2045fe3cbd9a3686098b4e4d5cf041aeeeef209dc29dd228c8",
+    "method": "publisher_readme",
+    "url": "https://ieee-dataport.org/documents/arahaul-outdoor-wireless-backhaul-link-performance-weather-measurements"
+  },
+  {
+    "path": "ararsrp/README.md",
+    "bytes": 10345,
+    "sha256": "73005de3fc811fa9d796702b961b72f5585f725ee680a027509a0ed05b11930b",
+    "method": "publisher_readme",
+    "url": "https://ieee-dataport.org/documents/ara-cots-5g-nr-spatio-temporal-rsrp-measurement-dataset"
+  },
+  {
+    "path": "araue/README.md",
+    "bytes": 14750,
+    "sha256": "a2e4ba2833608616f888742234e951c08274c0aee336f016abfee8cc899d495e",
+    "method": "publisher_readme",
+    "url": "https://ieee-dataport.org/documents/ara-rural-cots-5g-nr-ue-measurement-dataset"
+  },
+  {
+    "path": "coloran/1010123456044_metrics.csv",
+    "bytes": 250739,
+    "sha256": "1076c10856d21b2ba1da8a42232e4ef473377c1766932621db1974a50862b630",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp5/bs7/slices_bs7/1010123456044_metrics.csv"
+  },
+  {
+    "path": "coloran/1010123456045_metrics.csv",
+    "bytes": 252318,
+    "sha256": "c14acdf413d58ee942cee7a5cd8972522ee84a1c2cf30f13ab2871325a4f3ebd",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp5/bs7/slices_bs7/1010123456045_metrics.csv"
+  },
+  {
+    "path": "coloran/1010123456046_metrics.csv",
+    "bytes": 243215,
+    "sha256": "61b7853bab995c57fb5dc11723f8dc08d1012b6f8a99d10887a98a41295c358e",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp5/bs7/slices_bs7/1010123456046_metrics.csv"
+  },
+  {
+    "path": "coloran/1010123456047_metrics.csv",
+    "bytes": 249971,
+    "sha256": "93fd782db2dfc46a4b3404d0e528beb858edef77d199046c2de0055c5f6f130e",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp5/bs7/slices_bs7/1010123456047_metrics.csv"
+  },
+  {
+    "path": "coloran/1010123456048_metrics.csv",
+    "bytes": 261330,
+    "sha256": "49357137631efe1f7cae0f058da6f847d933d7652ba76fe20f332b16aaed0ccf",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp5/bs7/slices_bs7/1010123456048_metrics.csv"
+  },
+  {
+    "path": "coloran/1010123456049_metrics.csv",
+    "bytes": 244446,
+    "sha256": "b747a8459323119a3020fe2e861cd02b23093dc75f5efc6ad76dc75f4ec3ee83",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/colosseum-oran-coloran-dataset/bd86629d07d5fbfb778ebe3afd9d0b05e5191c6b/rome_static_medium/sched0/tr0/exp5/bs7/slices_bs7/1010123456049_metrics.csv"
+  },
+  {
+    "path": "eu-mesh/topologies.tar.gz",
+    "bytes": 19966034,
+    "sha256": "299dcb74bfcc9c92609f684e584ce2a32a9b462ed8057b28338ded0099679fc7",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/1218746/files/topologies.tar.gz/content",
+    "publisher_checksum": "md5:fbc4217c0bd9e7b5973b17bc237ef362"
+  },
+  {
+    "path": "guifisants/telemetry.csv.gz",
+    "bytes": 41587855,
+    "sha256": "babab98e6a8ce0f11e235af66c3bc66b484a974b0c8875116c92812575ab0828",
+    "method": "direct",
+    "url": "https://dataverse.harvard.edu/api/access/datafile/7080709"
+  },
+  {
+    "path": "guifisants/topology.pkl.bz2",
+    "bytes": 37183528,
+    "sha256": "a2bf071c43422935fbf00ca9fc73cae1878142bae60d7b58cf78b8cdd6059903",
+    "method": "direct",
+    "url": "https://dataverse.harvard.edu/api/access/datafile/7080710"
+  },
+  {
+    "path": "ioda/bgp.json",
+    "bytes": 2962,
+    "sha256": "436013d3e10c9ec515186404e9ad706a26c48761090efb16394df66832de9dc7",
+    "method": "direct",
+    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/US?from=1727395200&until=1727481600&datasource=bgp",
+    "series_sha256": "49383b808c590dbb52c4eeaa534b2309a6cc8bba37c97cb1393f587b4c75ca77"
+  },
+  {
+    "path": "ioda/merit-nt.json",
+    "bytes": 2547,
+    "sha256": "29e430fe89494cc0f2400d09be8764eeb8e3bc781706744161d9e2393dbb1e5a",
+    "method": "direct",
+    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/US?from=1727395200&until=1727481600&datasource=merit-nt",
+    "series_sha256": "3f670b9026deb8aed1495cc1ceacaa0467e415d230463faf86983a19ecc85c4d"
+  },
+  {
+    "path": "ioda/ping-slash24.json",
+    "bytes": 1693,
+    "sha256": "13bde0aff49fa6a4a29a25bfd61cd455a1de918d43a66d16cb507d7fb9d5eaa7",
+    "method": "direct",
+    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/US?from=1727395200&until=1727481600&datasource=ping-slash24",
+    "series_sha256": "e419d29430e61ffda85f9efbc63667e7545c040337eac4a013239fbb38f3cbb2"
+  },
+  {
+    "path": "mlab/downloads_by_country_subdivision1_asn.parquet",
+    "bytes": 11747551,
+    "sha256": "77e211aba913ccb3fa5a328737a537089d945fdd2da28407331e456d493f1d4b",
+    "method": "direct",
+    "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20240901T000000Z/20241001T000000Z/downloads_by_country_subdivision1_asn/data.parquet",
+    "publisher_checksum": "sha256:77e211aba913ccb3fa5a328737a537089d945fdd2da28407331e456d493f1d4b"
+  },
+  {
+    "path": "mlab/uploads_by_country_subdivision1_asn.parquet",
+    "bytes": 5230316,
+    "sha256": "dd906d3d2cb07f19424c31d14f44bfe4ad478a4d2045a7c1a882daa13613b368",
+    "method": "direct",
+    "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20240901T000000Z/20241001T000000Z/uploads_by_country_subdivision1_asn/data.parquet",
+    "publisher_checksum": "sha256:dd906d3d2cb07f19424c31d14f44bfe4ad478a4d2045a7c1a882daa13613b368"
+  },
+  {
+    "path": "nist/cipheroff_0003-throughput.csv",
+    "bytes": 383002,
+    "sha256": "298036840b24327d7529e08918ebfd120c9c62c579f804c7b7e4566db8f9f107",
+    "method": "deflated_zip_member",
+    "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-3430/DARE_Data_Public/Full_dataset/Tranche_A.zip",
+    "member": "Tranche_A/Session_1/cipheroff_0003/traffic_generator/220909_132504_UECOMBINED_CARRIERTHROUGHPUTOVERVIEW.csv",
+    "start": 376283,
+    "compressed_length": 65413
+  },
+  {
+    "path": "nist/cipheron_0001-throughput.csv",
+    "bytes": 405661,
+    "sha256": "85ecd9799f295db184adee4ab8e1a4e088ea519af5837f2ab8269c30278b79fd",
+    "method": "deflated_zip_member",
+    "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-3430/DARE_Data_Public/Full_dataset/Tranche_A.zip",
+    "member": "Tranche_A/Session_1/cipheron_0001/traffic_generator/220909_125427_UECOMBINED_CARRIERTHROUGHPUTOVERVIEW.csv",
+    "start": 61749739,
+    "compressed_length": 66803
+  },
+  {
+    "path": "nist/measurement-key.csv",
+    "bytes": 20004,
+    "sha256": "95d7207ba276ac56475be13fc4156e51acaa4ed1359e358e615f45dfe9b02d35",
+    "method": "direct",
+    "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-3430/DARE_Data_Public/Full_dataset/variable_name_key.csv"
+  },
+  {
+    "path": "nist/processed_data_A.csv",
+    "bytes": 191657,
+    "sha256": "2b459edb435b3be2a66013fdb88e3e224ae6cd05d6a19a5a647d79dd480cb812",
+    "method": "deflated_zip_member",
+    "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-3430/DARE_Data_Public/Full_dataset/Tranche_A.zip",
+    "member": "Tranche_A/processed_data_A.csv",
+    "start": 114644,
+    "compressed_length": 54169
+  },
+  {
+    "path": "ny-cbrs/LICENSE",
+    "bytes": 19333,
+    "sha256": "336255dc30193e8e15d689d9481bb05673d89055718f3a96923a7ffb99adbbaf",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/WN4SS/CBRSdata/665e233457e0c6faddf3d49752d83e8f632cdc92/LICENSE",
+    "git_blob": "108b5f002fc31efe11d881de2cd05329ebe8cc37"
+  },
+  {
+    "path": "ny-cbrs/README.md",
+    "bytes": 9161,
+    "sha256": "b523ef44bbee77e0297b146cf7d3f1d3edb17cd8e38f3e75b7858803168420fc",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/WN4SS/CBRSdata/665e233457e0c6faddf3d49752d83e8f632cdc92/README.md",
+    "git_blob": "9058ee3d55ee71135eb4ddf8b729fe884f9a7460"
+  },
+  {
+    "path": "ny-cbrs/kpi/kpi_data_buffalo.zip",
+    "bytes": 15056060,
+    "sha256": "308ffe8fffeef40644331dd26216da98e5a41755374d40d50ad4c848cfa3e8da",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/WN4SS/CBRSdata/665e233457e0c6faddf3d49752d83e8f632cdc92/kpi/kpi_data_buffalo.zip",
+    "git_blob": "f572f0793a33216543c43424b831ab9017eff67a"
+  },
+  {
+    "path": "ny-cbrs/kpi/kpi_data_elmira.csv",
+    "bytes": 5482143,
+    "sha256": "ee082d4595e0d5b3eeccc1bb74462f907d9a1cc440b1c0f00a050f238996e34c",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/WN4SS/CBRSdata/665e233457e0c6faddf3d49752d83e8f632cdc92/kpi/kpi_data_elmira.csv",
+    "git_blob": "80f2bd6474a018b51cd2df0f32ae5d2936b81ef0"
+  },
+  {
+    "path": "ny-cbrs/weather/weather_data_buffalo.csv",
+    "bytes": 1666770,
+    "sha256": "564da31f4ebb12a7e00b2c054ae90d1c88b771b38c857ab1053413051076cacb",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/WN4SS/CBRSdata/665e233457e0c6faddf3d49752d83e8f632cdc92/weather/weather_data_buffalo.csv",
+    "git_blob": "469e3f85d84d44434fbc91a0289d2e2c975aa7a6"
+  },
+  {
+    "path": "ny-cbrs/weather/weather_data_elmira.csv",
+    "bytes": 521347,
+    "sha256": "3044a996f4dad1c65b858298af474f0adbdcdd8dfc8025b83b54c77cbd79d997",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/WN4SS/CBRSdata/665e233457e0c6faddf3d49752d83e8f632cdc92/weather/weather_data_elmira.csv",
+    "git_blob": "89362d086fc098107f516f690f24bee27da0f2b6"
+  },
+  {
+    "path": "ookla/2024-Q3-fixed.parquet",
+    "bytes": 364335655,
+    "sha256": "bef9f0f8e9063b3a2affb87965472a60e74d15e2989632faa7982c60af436017",
+    "method": "direct",
+    "url": "https://ookla-open-data.s3.us-west-2.amazonaws.com/parquet/performance/type=fixed/year=2024/quarter=3/2024-07-01_performance_fixed_tiles.parquet"
+  },
+  {
+    "path": "openmrg/OpenMRG.zip",
+    "bytes": 317994487,
+    "sha256": "4e074968619f633b3fc5e5206c929e1ea38fbe02300765d781b1441ff961497a",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/7107689/files/OpenMRG.zip/content",
+    "publisher_checksum": "md5:4e4cdf6ced4d45a084c348f245b8d690"
+  },
+  {
+    "path": "openwrt/issue-17611.json",
+    "bytes": 7854,
+    "sha256": "ae06cdc8b8a67c5a1c9156dc4e779719f928ddabf683fcd1e3e6ea970f057cbe",
+    "method": "direct",
+    "url": "https://api.github.com/repos/openwrt/openwrt/issues/17611"
+  },
+  {
+    "path": "openwrt/issue-5093.json",
+    "bytes": 4570,
+    "sha256": "92baa7a33aae4d97e34b0d94ffe5d19ca9f43c997068e85c7b1af7ac09bc75e2",
+    "method": "direct",
+    "url": "https://api.github.com/repos/openwrt/openwrt/issues/5093"
+  },
+  {
+    "path": "openwrt/issue-5195.json",
+    "bytes": 6150,
+    "sha256": "c92f595dd3a0999aa41f2ca0683657584240e8e7abf39ebbff2796c47f1152d6",
+    "method": "direct",
+    "url": "https://api.github.com/repos/openwrt/openwrt/issues/5195"
+  },
+  {
+    "path": "openwrt/issue-9222.json",
+    "bytes": 3628,
+    "sha256": "328c05f2e37569fc845449273b4b5fe3ba378bbb62c76125563450afa193e582",
+    "method": "direct",
+    "url": "https://api.github.com/repos/openwrt/openwrt/issues/9222"
+  },
+  {
+    "path": "preseem/2020q3-report.pdf",
+    "bytes": 37197069,
+    "sha256": "8ceac02e1b0c9c36664c3f62c3429ee592d414d1894889d372303e3427806c61",
+    "method": "direct",
+    "url": "https://preseem.com/wp-content/uploads/2020/10/Preseem-Fixed-Wireless-Network-Report-2020-Q3-Fall-Edition.pdf"
+  },
+  {
+    "path": "ranalyzer/processed.csv",
+    "bytes": 4284297,
+    "sha256": "39285b531ff24612afba1057c54610e5df130b498eb24e8966fe3e4ee3f7069a",
+    "method": "direct",
+    "url": "https://raw.githubusercontent.com/wineslab/RANalyzer-Dataset/32253c890fd05761c7fa205428c2571554f8bd6c/processed-dataset.csv"
+  },
+  {
+    "path": "ripe/probe-events-20240927T0000Z-0100Z.json",
+    "bytes": 102837,
+    "sha256": "1b1f1f75c6f7c8725e38fd8e5783d8704f68feb5fdf45ee57e3da5a3f7eaacc0",
+    "method": "direct",
+    "url": "https://atlas.ripe.net/api/v2/measurements/7000/results/?start=1727395200&stop=1727398800&format=json"
+  },
+  {
+    "path": "ripe/probes-20240927.json.bz2",
+    "bytes": 1847726,
+    "sha256": "0f619cb8189b473788c1d9081cd82b9e35a71dfcafe806a8d6d531b77d786a9e",
+    "method": "direct",
+    "url": "https://ftp.ripe.net/ripe/atlas/probes/archive/2024/09/20240927.json.bz2"
+  },
+  {
+    "path": "sk-ran/Dataset_01.zip",
+    "bytes": 8333223,
+    "sha256": "e54a08b7df91526a02b3c214cd54bb42e0ddd938fe4d00e4e91ce44fc6c7abae",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/17815388/files/Dataset_01.zip/content",
+    "publisher_checksum": "md5:cba4e8c2887c0d9382c6a63736fe5ad5"
+  },
+  {
+    "path": "sk-ran/Dataset_02.zip",
+    "bytes": 49441996,
+    "sha256": "1fbc32965308d0a202720e7cc89b6414d4c7fde4de8540920ee11a597e6e2c06",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/17815388/files/Dataset_02.zip/content",
+    "publisher_checksum": "md5:7d9c1c019e5d18bf318b4e4ad9393d91"
+  },
+  {
+    "path": "sk-ran/Dataset_03.zip",
+    "bytes": 709421773,
+    "sha256": "292fda5355f35f4ca0a8d30473fd42380b692d703c1c1572ae606abcffa5bfa9",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/17815388/files/Dataset_03.zip/content",
+    "publisher_checksum": "md5:f9e3517853f6a21f3b49ad089f1b8da0"
+  },
+  {
+    "path": "sk-ran/README.md",
+    "bytes": 2312,
+    "sha256": "d42dc2aaf065dbd18f15bd2d997978430e7da4517801743c3ce1506d4d0d72f1",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/17815388/files/README.md/content",
+    "publisher_checksum": "md5:092277c2bb7bd59a6635185456f3f406"
+  },
+  {
+    "path": "spotlight/baseline.zip",
+    "bytes": 9222266,
+    "sha256": "411719b7507210122e5d70946aca61a55d094cd1ff8f33bdc4983c6a6370ab68",
+    "method": "direct",
+    "url": "https://drive.usercontent.google.com/download?id=12Rof9jZRq60RRwJ9qCQlnmmVoteZrokt&export=download"
+  },
+  {
+    "path": "spotlight/network-platform.csv",
+    "bytes": 19470465,
+    "sha256": "884f31ba634998aac8bca30fdf207ae86a874ed7a10ce410c77f1f3d71287c79",
+    "method": "direct",
+    "url": "https://drive.usercontent.google.com/download?id=1ZuMORp0RpcInKrw8iTILpHDAa8z1Ia4w&export=download"
+  },
+  {
+    "path": "spotlight/network-radio.csv",
+    "bytes": 18679275,
+    "sha256": "3ac4ab5ad5114745d4b15f073459f27e2f32e48cf2b91c292e55c1fdcf43821d",
+    "method": "direct",
+    "url": "https://drive.usercontent.google.com/download?id=1ir1ZML322eUWcudczVSDQWRwSMDxgGKN&export=download"
+  },
+  {
+    "path": "spotlight/radio-platform.csv",
+    "bytes": 25544055,
+    "sha256": "7502438c61994d43615112f1905d9a705d558f2d34a089ce915af20b27ca5499",
+    "method": "direct",
+    "url": "https://drive.usercontent.google.com/download?id=1qAKm1h5Iz3mjJe0HRoccOBNEXk421SyH&export=download"
+  },
+  {
+    "path": "spotlight/radio-radio.csv",
+    "bytes": 24237769,
+    "sha256": "8d738f39a143480807696cc100e11207e0cf631fcdb5fb2b704a92066fba4d2a",
+    "method": "direct",
+    "url": "https://drive.usercontent.google.com/download?id=11sPAXJqlajPDcmLp4bvu0PI_qn4NM-8S&export=download"
+  },
+  {
+    "path": "us-anchors/LICENSE.txt",
+    "bytes": 561,
+    "sha256": "e41202c97916c021ca0ea100e052e46c7e9943e325d9f0a2fa8c475e87804bd9",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/22733300/files/LICENSE.txt/content",
+    "publisher_checksum": "md5:db2a5510e6224c3adfe0a3680f05abba"
+  },
+  {
+    "path": "us-anchors/README.md",
+    "bytes": 3103,
+    "sha256": "83759af06c96d666e35079101cf8f66f033b5f2d399d8d7e051340eda5f16892",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/22733300/files/README.md/content",
+    "publisher_checksum": "md5:54984eeae229ee6ef24d8137d2707647"
+  },
+  {
+    "path": "us-anchors/cai_measurements_anonymized.csv.gz",
+    "bytes": 43700390,
+    "sha256": "c0ae41511c9d8342953b161c1d3b3cf80c100779112a93be95a3490c9c0b853c",
+    "method": "direct",
+    "url": "https://zenodo.org/api/records/22733300/files/cai_measurements_anonymized.csv.gz/content",
+    "publisher_checksum": "md5:14ba2b9a06b46661d447a200e8105e56"
+  },
+  {
+    "path": "us-drives/atnt_day_1_d2_rtt.csv",
+    "bytes": 13731894,
+    "sha256": "bc3aeaf78bbde4c1f547e24c92f5959794816a2904b25eabdc76a1530c032de4",
+    "method": "direct",
+    "url": "https://media.githubusercontent.com/media/NUWiNS/pam2025-multi-carrier-dataset/782b712599f3710f7d3acff57097af6ca14660ae/datasets/analysis_ready_files/rtt_aligned_tech/atnt/d2/atnt_day_1_d2_rtt.csv"
+  },
+  {
+    "path": "us-drives/tmobile_day_1_d2_rtt.csv",
+    "bytes": 13765631,
+    "sha256": "b6248cc23eee027497a9054c8cc75b40256d4e4836ec2a9ed380e45137f6c8ab",
+    "method": "direct",
+    "url": "https://media.githubusercontent.com/media/NUWiNS/pam2025-multi-carrier-dataset/782b712599f3710f7d3acff57097af6ca14660ae/datasets/analysis_ready_files/rtt_aligned_tech/tmobile/d2/tmobile_day_1_d2_rtt.csv"
+  },
+  {
+    "path": "us-drives/verizon_day_1_d2_rtt.csv",
+    "bytes": 12676597,
+    "sha256": "13dd765b895fe69b6085436a0f2f9a9d4e4ea07f02f5111a076784af6da181be",
+    "method": "direct",
+    "url": "https://media.githubusercontent.com/media/NUWiNS/pam2025-multi-carrier-dataset/782b712599f3710f7d3acff57097af6ca14660ae/datasets/analysis_ready_files/rtt_aligned_tech/verizon/d2/verizon_day_1_d2_rtt.csv"
+  },
+  {
+    "path": "utah-bead/exhibit-B.csv",
+    "bytes": 7784,
+    "sha256": "597fedb01394474a36b21ff19f44ba8a268b7fcf415d1d3c6065f01b0df2bca2",
+    "method": "direct",
+    "url": "https://docs.google.com/spreadsheets/d/1mNdeXhe9bAfSvFKHKkcNChJIvDU4PvdhVs8fe7LcvuY/export?format=csv"
+  }
+]

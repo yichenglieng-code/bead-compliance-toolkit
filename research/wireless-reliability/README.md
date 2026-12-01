@@ -14,6 +14,10 @@ This experiment tests whether the other devices on a base station help forecast 
 
 The next-30-second gain over the last cell mean was 0.01907 Mbps, with a 95% paired experiment-bootstrap interval of 0.00947 to 0.02801 Mbps. The same comparison on new repetitions at previously seen stations had a 1.8% point estimate and a gain interval that crossed zero. Unseen stations in previously seen experiment sessions showed a 36.3% reduction. This study covers one emulated urban RAN. A production rural ISP, different hardware, larger fan-out and actual customer outage minutes require external validation. Extra 90- and 150-second trailing-mean baselines are a post-hoc sensitivity analysis.
 
+## Data for follow-up studies
+
+The [public data catalog with a Chinese quick start](data-library/README.md) covers household CPE telemetry, commercial sector load, labeled testbed faults and broadband measurements. It includes source links, access conditions and a verified download manifest.
+
 ## Run the predictor
 
 The exported ridge model uses six terminals observed on the same base station during the same completed 30-second interval. Choose one focal terminal using the zero-based index. For each terminal supply mean downlink Mbps, its 10th percentile, its population standard deviation, mean CQI, and the difference between the mean of its last 20 and first 20 throughput samples (Mbps). The experiment requires at least 60 valid samples spanning at least 20 seconds per terminal. This sampling rate differs from a device heartbeat every few minutes. All six focal choices are scored separately against the same future cell mean and then averaged at the station level. The inference script uses the Python standard library.
