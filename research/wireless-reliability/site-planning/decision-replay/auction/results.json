@@ -1,0 +1,96 @@
+{
+  "input_available_by": "2020-12-07",
+  "standalone_winning_bids": 52809,
+  "excluded_original_bids": {
+    "joint_package_bids": 310
+  },
+  "review_budget": 5280,
+  "notices": {
+    "DA-21-910A2.txt": {
+      "attachment_date": "07/26/2021",
+      "unique_matched_areas": 584,
+      "excluded_notice_rows": {
+        "non_single_area_name_or_group": 5
+      },
+      "expected_matches_uniform_random": 58.39,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 100,
+          "share_of_notice_matches": 0.171233,
+          "share_of_queue_named": 0.018939,
+          "original_winning_bidders_with_hits": 8,
+          "states_with_hits": 12,
+          "max_hits_for_one_original_bidder": 67,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 117.339
+        },
+        "low_support_per_location": {
+          "matches": 166,
+          "share_of_notice_matches": 0.284247,
+          "share_of_queue_named": 0.031439,
+          "original_winning_bidders_with_hits": 18,
+          "states_with_hits": 18,
+          "max_hits_for_one_original_bidder": 85,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 166.0
+        },
+        "largest_assigned_support": {
+          "matches": 44,
+          "share_of_notice_matches": 0.075342,
+          "share_of_queue_named": 0.008333,
+          "original_winning_bidders_with_hits": 7,
+          "states_with_hits": 13,
+          "max_hits_for_one_original_bidder": 28,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 44.0
+        }
+      }
+    },
+    "DA-21-1582A3.txt": {
+      "attachment_date": "12/16/2021",
+      "unique_matched_areas": 999,
+      "excluded_notice_rows": {
+        "non_single_area_name_or_group": 2
+      },
+      "expected_matches_uniform_random": 99.883,
+      "methods": {
+        "low_support_over_reserve": {
+          "matches": 18,
+          "share_of_notice_matches": 0.018018,
+          "share_of_queue_named": 0.003409,
+          "original_winning_bidders_with_hits": 4,
+          "states_with_hits": 4,
+          "max_hits_for_one_original_bidder": 10,
+          "ties_at_boundary": 2065,
+          "boundary_slots": 1664,
+          "expected_hits_uniform_boundary_ties": 17.223
+        },
+        "low_support_per_location": {
+          "matches": 191,
+          "share_of_notice_matches": 0.191191,
+          "share_of_queue_named": 0.036174,
+          "original_winning_bidders_with_hits": 5,
+          "states_with_hits": 7,
+          "max_hits_for_one_original_bidder": 103,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 191.0
+        },
+        "largest_assigned_support": {
+          "matches": 77,
+          "share_of_notice_matches": 0.077077,
+          "share_of_queue_named": 0.014583,
+          "original_winning_bidders_with_hits": 4,
+          "states_with_hits": 5,
+          "max_hits_for_one_original_bidder": 60,
+          "ties_at_boundary": 1,
+          "boundary_slots": 1,
+          "expected_hits_uniform_boundary_ties": 77.0
+        }
+      }
+    }
+  }
+}
